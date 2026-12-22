@@ -1,14 +1,10 @@
-El siguiente texto está escrito en castellano. Si quieres otro idioma, haz uso de la IA o aprende el idioma en el cual me expreso.
-
----
-
 Este repositorio alberga el contenido de https://alunya-cat.github.io. Os enseñaré paso a paso cómo tener un blog parecido sin que tengas ningún tipo de conocimiento tecnológico previo, el cual por cierto yo no tengo.
 
 # Creamos nuestra carpeta con el compilador de Luasmith
 
 1. Añadimos el archivo **luasmith** que podemos descargar de su autor [original](https://github.com/jaredkrinke/luasmith/).
 2. Reorganizamos el contenido de la carpeta de la siguiente forma, donde *content* tendrá el contenido de los archivos Markdown. Recomiendo tener los archivos .md sin espacios y utilizar los guiones como alternativa porque, si no, cuando se genere la URL aparecerá *%20* donde debería haber un espacio.
-3. Ejecutamos `./luasmith catala content out` y encontraremos los archivos generados en formato HTML en la carpeta `out` (el tema usa `./` como destino si no se indica otra carpeta).
+3. Ejecutamos `./luasmith catala` y encontraremos los archivos generados en formato HTML en la carpeta.
 
 # Conectamos el repositorio de Github con nuestra carpeta
 
@@ -39,7 +35,7 @@ Este repositorio alberga el contenido de https://alunya-cat.github.io. Os enseñ
 Con los archivos ya preparados de `git add .` guardamos los cambios con `git commit -m "tu mensaje"` y los subimos con `git push -u origin main`.
 
 Ya tenemos todos los archivos que queríamos en Github, pero *Github Pages* no es capaz de construir el sitio web cuando los archivos *.html* se encuentran dentro de una subcarpeta. 
-- Podemos especificar con **git** una rama para *gh-pages* con `git subtree push --prefix out origin gh-pages`, donde **out** es nuestra carpeta donde se encuentran los archivos generados por *luasmith*.
+- Podemos especificar con **git** una rama para *gh-pages* con `git subtree push --prefix out origin gh-pages`, donde **.** es nuestra carpeta donde se encuentran los archivos generados por *luasmith*.
 - Tenemos que decirle a *Github Pages* que haga uso de esa rama entrando en *Repository Settings > Pages > Deploy from branch > gh-pages*.
 
 # Listos
