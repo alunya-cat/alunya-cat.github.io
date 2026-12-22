@@ -9,12 +9,7 @@ type: article
 
 Son las 4 de la madrugada y el despertador está a punto de sonar.
 
-Me levanto unos 10 minutos antes de la alarma porque mi cuerpo ya se ha acostumbrado a este horario. Me han entrenado, como a un perro. Durante ese tiempo muerto, me gusta reflexionar sobre mi destino.
-
-- ¿Debería esforzarme más?
-- ¿Servirá de algo?
-
-La alarma suena, es hora de levantarse.
+Me levanto unos 10 minutos antes de la alarma porque mi cuerpo ya se ha acostumbrado a este horario. Me han entrenado, como a un perro. La alarma suena, es hora de levantarse.
 
 Lo primero que hago es ducharme porque, si no, cualquier silla será mi tumba. Me ducho con agua fría, no porque lo dijera algún loco de Internet, sino porque sale más barato.
 
