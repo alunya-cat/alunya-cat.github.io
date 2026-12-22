@@ -1,5 +1,5 @@
 <% 
--- Filter out draft posts
+-- Filtrar las entradas en borrador
 local filtered_posts = {}
 
 for _, item in ipairs(items) do
@@ -11,25 +11,25 @@ for _, item in ipairs(items) do
     end
 end
 
--- Sort posts by date (newest first)
+-- Ordenar las entradas por fecha (las más recientes primero)
 local posts = table.sortBy(filtered_posts, "date", true) 
 
--- Get the date of the most recent post
+-- Obtener la fecha de la entrada más reciente
 local first_date = "1970-01-01"
 if posts[1] and posts[1].date then
     first_date = posts[1].date
 end
 
--- Utility function to strip HTML syntax highlighting
+-- Función auxiliar para eliminar el resaltado de sintaxis HTML
 local function cleanText(str)
-    -- If the input is not a string (nil, number, or table), return an empty string
+    -- Si la entrada no es una cadena (nil, número o tabla), devolver una cadena vacía
     if type(str) ~= "string" then return "" end
     
-    -- Clean syntax highlighter tags if they are in normal HTML
+    -- Limpiar las etiquetas del resaltador de sintaxis si están en HTML normal
     str = string.gsub(str, "<span class=\"hl%-[^\"]+\">", "")
     str = string.gsub(str, "</span>", "")
     
-    -- Clean syntax highlighter tags if they are escaped (fixes the apostrophe bug)
+    -- Limpiar las etiquetas del resaltador de sintaxis si están escapadas (corrige el error del apóstrofo)
     str = string.gsub(str, "&lt;span class=&quot;hl%-[^&]+&quot;&gt;", "")
     str = string.gsub(str, "&lt;/span&gt;", "")
     

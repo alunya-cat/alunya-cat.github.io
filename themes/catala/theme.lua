@@ -1,45 +1,49 @@
 -- ==========================================
--- INDEX
+-- ÍNDICE
 -- ==========================================
--- DATE FORMATTING HELPERS
--- KEYWORD / TAGS HELPERS
--- POST LIST TEMPLATE: blog.etlua
--- SYNTAX HIGHLIGHTING: post.etlua
--- FOOTNOTES GENERATOR: post.etlua
--- TABLE OF CONTENTS (TOC): post.elua
--- POMODORO GRAPH GENERATOR: status.etlua
--- SITE CONFIGURATION
--- BUILD PIPELINE
+-- CARGA DE MÓDULOS Y DATOS DEL TEMA
+-- AYUDANTES DE FORMATO DE FECHA
+-- AYUDANTES DE PALABRAS CLAVE / ETIQUETAS
+-- PLANTILLA DE LISTA DE ENTRADAS: blog.etlua
+-- ÍNDICE DE CONTENIDOS (TOC): post.etlua
+-- GENERADOR DE GRÁFICA POMODORO: status.etlua
+-- CONFIGURACIÓN DEL SITIO
+-- FLUJO DE COMPILACIÓN
 -- ==========================================
 
--- Load shared theme functions and utilities 
+-- ==========================================
+-- CARGA DE MÓDULOS Y DATOS DEL TEMA
+-- ==========================================
+
+-- Cargar funciones y utilidades compartidas del tema
 shared = require("themes.shared")
 
-local booksData = require("themes.books_data")
-
-local statusData = require("themes.status")
+-- Cargar los datos relativos al directorio de este theme.lua
+-- (ver fs.doThemeFile en docs/api.md)
+local booksData = fs.doThemeFile("../books_data.lua")
+local statusData = fs.doThemeFile("../status.lua")
 
 -- ==========================================
--- DATE FORMATTING HELPERS
+-- AYUDANTES DE FORMATO DE FECHA
 -- ==========================================
 
--- Date output and month names
+-- Salida de fecha y nombres de meses (formato localizado en español)
 local htmlDateTemplate = etlua.compile([[<time datetime="<%= short %>"><%= long %></time>]])
 
-local months = { "Gener", "Febrer", "Març", "Abril", "Maig", "Juny", "Juliol", "Agost", "Setembre", "Octubre", "Novembre", "Desembre" }
+local months = { "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre" }
 
--- Function to generate a short date format (e.g Març 11)
+-- Función para generar un formato de fecha corto (p. ej., Marzo 11)
 function htmlifyDateShort(date)
 	local year, month, day = string.match(date, "^(%d%d%d%d)-(%d%d)-(%d%d)")
 	return htmlDateTemplate({ short = date, long = months[string.toNumber(month)] .. " " .. day })
 end
--- Function to generate a long numerical, date format (e.g., "11-3-2026")
+-- Función para generar un formato de fecha numérico largo (p. ej., "11-3-2026")
 function htmlifyDateNum(date)
 	local year, month, day = string.match(date, "^(%d%d%d%d)-(%d%d)-(%d%d)")
 	local numericDate = day .. "-" .. month .. "-" .. year
 	return htmlDateTemplate({ short = date, long = numericDate })
 end
--- Function to generate a long, fully localized date format (e.g., "11 de març de 2026")
+-- Función para generar un formato de fecha largo totalmente localizado (p. ej., "11 de marzo de 2026")
 function htmlifyDate(date)
 	local year, month, day = string.match(date, "^(%d%d%d%d)-(%d%d)-(%d%d)")
 	local longDate = string.toNumber(day) .. " de " .. string.lower(months[string.toNumber(month)]) .. " de " .. year
@@ -47,26 +51,25 @@ function htmlifyDate(date)
 end
 
 -- ==========================================
--- KEYWORD / TAGS HELPERS
+-- AYUDANTES DE PALABRAS CLAVE / ETIQUETAS
 -- ==========================================
 
--- Template to generate the list of clickable tags/keywords with a separator (-)
+-- Plantilla para generar la lista de etiquetas/palabras clave clicables con un separador (-)
 local keywordListTemplate = etlua.compile([[<%
 for i, k in ipairs(keywords) do -%><% if i > 1 then %> - <% end %><a href="<%= pathToRoot %>topics/<%= k %>.html">#<%= k %></a>
 <% end -%>]])
 
--- Function to render the keyword list template
+-- Función para renderizar la plantilla de la lista de palabras clave
 function keywordList(pathToRoot, keywords)
 	return keywordListTemplate({ pathToRoot = pathToRoot, keywords = keywords })
 end
 
 -- ==========================================
--- POST LIST TEMPLATE: blog.etlua
+-- PLANTILLA DE LISTA DE ENTRADAS: blog.etlua
 -- ==========================================
 
--- Template to render the list of posts (title+date)
+-- Plantilla para renderizar la lista de entradas (título+fecha)
 local postListTemplate = etlua.compile([[
-<% local lastYear = nil -%>
 <ul class="post-list-container">
 <% for i, item in ipairs(table.sortBy(items, "date", true)) do -%>
     <li class="post-row">
@@ -79,138 +82,60 @@ local postListTemplate = etlua.compile([[
 </ul>
 ]])
 
--- Function to execute the post list template
+-- Función para ejecutar la plantilla de la lista de entradas
+-- Sólo se muestran las entradas con type = "article" (las páginas no se listan)
 function postList(self)
-	return postListTemplate({ pathToRoot = self.pathToRoot, items = self.items })
+	return postListTemplate({
+		pathToRoot = self.pathToRoot,
+		items = table.include(self.items, function (item)
+			return item.type == "article" and shared.hasDate(item)
+		end),
+	})
 end
 
 -- ==========================================
--- SYNTAX HIGHLIGHTING: post.etlua
+-- ÍNDICE DE CONTENIDOS (TOC): post.etlua
 -- ==========================================
+-- Usa el generador nativo de luasmith (lib.item.createTableOfContents)
+-- y sustituye el marcador [TOC] (renderizado por md4c como <p>[TOC]</p>).
 
--- Hard-code syntax highlighting as normal HTML markup to support non-CSS browsers (e.g., terminal browsers)
-local tagToElement = {}
-for e, list in pairs({
-	i = {"comment", "preprocessor", "bold", "italic", "number", "underline", "string"},
-	b = {"tag", "function", "heading", "label", "annotation", "class", "type", "keyword"},
-	u = {"link", "list", "error", "regex"},
-}) do
-	for _, t in ipairs(list) do
-		tagToElement[t] = e
+local function decorateTocLinks(toc)
+	-- Usamos divs en lugar de listas para evitar que el navegador genere
+	-- marcadores numerados (los encabezados ya incluyen su propia numeración).
+	toc = string.gsub(toc, '<ol>', '<div class="toc-level">')
+	toc = string.gsub(toc, '</ol>', '</div>')
+	toc = string.gsub(toc, '<li>', '<div class="toc-item">')
+	toc = string.gsub(toc, '</li>', '</div>')
+	return (string.gsub(toc, '<a href="([^"]+)">(.-)</a>', function(href, label)
+		return '<a href="' .. href .. '" class="toc-link">' .. label .. '</a>'
+	end))
+end
+
+local function renderTableOfContents(item)
+	if type(item.content) ~= "string" then
+		return item.content
 	end
-end
 
--- Function to map parsed code tokens to their corresponding fallback HTML elements
-local function highlightSpan(verbatim, tag)
-	local element = tagToElement[tag] or "span"
-	return "<" .. element .. " class=\"hl-" .. tag .. "\">" .. verbatim .. "</" .. element .. ">"
-end
+	local content = item.content
+	local tocBlock = ""
 
--- ==========================================
--- FOOTNOTES GENERATOR: post.etlua
--- ==========================================
--- Parses markdown-style footnotes [^1] and creates hyperlinked references 
--- along with an ordered list of definitions at the bottom of the content.
-local function generateFootnotes(text)
-    if not text then return "" end
+	if string.find(content, "<p>%s*%[TOC%]%s*</p>") then
+		-- El reemplazo se hace con función para no interpretar caracteres "%"
+		content = string.gsub(content, "<p>%s*%[TOC%]%s*</p>", function () return "" end)
+		local toc = lib.item.createTableOfContents(item)
+		if toc ~= "" then
+			tocBlock = '<div id="toc" class="toc-container">\n'
+				.. '<nav class="toc-nav" aria-label="Tabla de contenidos">\n'
+				.. decorateTocLinks(toc) .. '\n'
+				.. '</nav>\n</div>\n'
+		end
+	end
 
-    local footnotes = {}
-    local order = {}
-    local count = 0
-
-    -- 1. Extract footnote definitions (e.g., [^1]: This is the text)
-    text = string.gsub(text, "%[%^([^%]]+)%]:%s*([^\n]+)", function(id, content)
-        if not footnotes[id] then
-            table.insert(order, id)
-        end
-        footnotes[id] = content
-        return "" 
-    end)
-
-    -- 2. Replace footnote references in text (e.g., [^1]) with superscript HTML links
-    text = string.gsub(text, "%[%^([^%]]+)%]", function(id)
-        if footnotes[id] then
-            count = count + 1
-            return string.format('<sup id="fnref:%s"><a href="#fn:%s" class="footnote-ref">%d</a></sup>', id, id, count)
-        else
-            -- If footnote definition is missing, leave the raw text
-            return string.format('[^%s]', id)
-        end
-    end)
-
-    -- 3. Inject the compiled footnote list at the bottom of the text
-    if #order > 0 then
-        local html = { '\n<hr class="footnotes-sep">\n<section class="footnotes">\n<ol>' }
-        for _, id in ipairs(order) do
-            local content = footnotes[id]
-            -- Adds a return arrow link to go back to the exact reference in the text
-            table.insert(html, string.format('<li id="fn:%s">%s <a href="#fnref:%s" class="footnote-backref" title="Tornar al text">↩</a></li>', id, content, id))
-        end
-        table.insert(html, '</ol>\n</section>')
-        
-        text = text .. table.concat(html, "\n")
-    end
-
-    return text
+	return tocBlock .. '<div class="post-content">\n' .. content .. '\n</div>'
 end
 
 -- ==========================================
--- TABLE OF CONTENTS (TOC): post.etlua
--- ==========================================
--- Scans for headers (#) and generates a TOC block where the [TOC] tag is placed.
--- Also appends a return arrow link next to each header in the document.
-local function generateTOC(text)
-    -- Exit early if the [TOC] marker is not present
-    if not text or not string.find(text, "%[TOC%]") then return text end
-
-    local toc_items = {}
-    local counter = 0
-
-    text = "\n" .. text
-
-    -- Find markdown headers and create anchors and TOC items
-    text = string.gsub(text, "\n(#+)%s+([^\n]+)", function(hashes, title)
-        counter = counter + 1
-        local level = #hashes
-        
-        -- Generate a URL-friendly slug from the title
-        local slug = string.lower(title)
-        slug = string.gsub(slug, "[%p]", "") 
-        slug = string.gsub(slug, "%s+", "-") 
-        if slug == "" then slug = "seccion-" .. counter end
-
-        -- Add the item to the TOC list
-        table.insert(toc_items, string.format('<li class="toc-h%d"><a href="#%s">%s</a></li>', level, slug, title))
-
-        -- Reconstruct the header with an invisible anchor and a return arrow link
-        return string.format('\n<a id="%s"></a>\n%s %s <a href="#toc" class="toc-return" title="Tornar a l\'índex">↩</a>', slug, hashes, title)
-    end)
-
-    text = string.sub(text, 2)
-
-    -- If no headers were found, just remove the [TOC] tag
-    if counter == 0 then
-        return string.gsub(text, "%[TOC%]", "")
-    end
-
-    -- Construct the final HTML block for the TOC
-    local toc_html = {
-        '<div id="toc" class="toc-container">',
-        '  <p class="toc-title">Continguts</p>',
-        '  <ul>',
-        table.concat(toc_items, "\n"),
-        '  </ul>',
-        '</div>'
-    }
-
-    -- Replace the [TOC] marker with the generated HTML
-    text = string.gsub(text, "%[TOC%]", table.concat(toc_html, "\n"))
-
-    return text
-end
-
--- ==========================================
--- POMODORO GRAPH GENERATOR: status.etlua
+-- GENERADOR DE GRÁFICA POMODORO: status.etlua
 -- ==========================================
 function renderPomodoroGraph(pomodoros)
     local html = {'<div class="pomodoro-wrapper">'}
@@ -222,8 +147,8 @@ function renderPomodoroGraph(pomodoros)
     local is_leap = (current_year % 4 == 0 and current_year % 100 ~= 0) or (current_year % 400 == 0)
     local days_in_year = is_leap and 366 or 365
     local first_wday = tonumber(os.date("%w", start_time))
-    -- Array of month names in Catalan
-    local month_names = { "Gen", "Feb", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Oct", "Nov", "Des" }
+    -- Lista de nombres de meses en español
+    local month_names = { "Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic" }
     local last_month = -1
     
     for i = 1, first_wday do
@@ -238,7 +163,7 @@ function renderPomodoroGraph(pomodoros)
         local col_index = math.floor((i + first_wday) / 7)
         
         if month_num ~= last_month then
-            -- left: calc(columna * (12px ancho + 4px gap))
+            -- left: calc(columna * (12px de ancho + 4px de separación))
             table.insert(months_html, string.format('<span class="pomodoro-month-label" style="left: calc(%d * 16px);">%s</span>', col_index, month_names[month_num]))
             last_month = month_num
         end
@@ -265,161 +190,174 @@ function renderPomodoroGraph(pomodoros)
 end
 
 -- ==========================================
--- SITE CONFIGURATION
+-- CONFIGURACIÓN DEL SITIO
 -- ==========================================
--- Default metadata used across the static site
+-- Metadatos del sitio centralizados en el tema (no requiere archivo site.lua)
 local site = {
 	title = "Alunya",
 	url = "https://alunya.cat/",
-    description = "Breus apunts sobre temes diversos, coses quotidianes que aprenc, coses que sé però sovint oblido, i qualsevol altra cosa que em vingui de gust escriure mentre aprenc en públic. No sempre és definitiu ni nou, però espero que sigui útil o, si més no, interessant.",
-    email = "tac.aynula@tac",
-    author = "Alan",
+	description = "Breves apuntes sobre temas diversos, cosas cotidianas que aprendo, cosas que sé pero a menudo olvido, y cualquier otra cosa que me apetezca escribir mientras aprendo en público. No siempre es definitivo ni nuevo, pero espero que sea útil o, al menos, interesante.",
+	subtitle = "El valor de intentarlo.",
+	email = "tac.aynula@tac",
+	author = {
+		name = "Alan",
+		email = "tac.aynula@tac",
+	},
+	links = {
+		{ "Usos", "usos.html" },
+		{ "Colofón", "colofon.html" },
+		{ "Lecturas", "books.html" },
+		{ "Sobre mi", "status.html" },
+	},
+	footer = [=[
+<footer class="window-footer">
+        <input type="checkbox" class="toggle" title="Cambiar tema">
+        <a href="https://github.com/alunya-cat/alunya-cat.github.io" aria-label="Github">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+        </a>
+        <a href="<%= pathToRoot %>feed.xml"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11a9 9 0 0 1 9 9"></path>
+                <path d="M4 4a16 16 0 0 1 16 16"></path>
+                <circle cx="5" cy="19" r="1"></circle>
+            </svg></a>
+        <label class="contact-toggle">
+            <input type="checkbox"> <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span class="email-reveal" style="unicode-bidi: bidi-override; direction: rtl;">
+                <%= site.email %>
+            </span>
+        </label>
+</footer>
+]=],
+	keywordDirectoryPattern = nil,
+	syntaxAliases = nil,
+	checkLinks = nil,
 }
 
--- Define input/output directories
+-- Compatibilidad con la forma antigua `author = "Nombre"` (el feed compartido
+-- espera `author.name` / `author.email`, según docs/api.md)
+if type(site.author) == "string" then
+	site.author = { name = site.author, email = site.email }
+end
+
+-- Definir los directorios de entrada/salida
 local source = args[3] or "content"
 local destination = args[4] or "./"
 
+-- Clasificación de contenido según su frontmatter:
+--   type: article -> se muestra en index.html, feed y listados de etiquetas
+--   type: page    -> se genera, pero no se muestra en los listados
+-- Si no se especifica, se usa "article"; por compatibilidad, los archivos que
+-- empiezan por "_" se consideran "page".
+local function isArticle(item)
+    return item.type == "article"
+end
+
+local function isContent(item)
+    return item.type == "article" or item.type == "page"
+end
+
 -- ==========================================
--- BUILD PIPELINE
+-- FLUJO DE COMPILACIÓN
 -- ==========================================
--- The sequence of operations the Static Site Generator executes to build the site
+-- La secuencia de operaciones que ejecuta el generador de sitios estáticos para construir el sitio
 return {
     readFromSource(source),
     
-    -- Inject raw static files that don't need compilation
+    -- Inyectar archivos estáticos sin procesar que no necesitan compilación
     injectFiles({ 
         ["style.css"] = fs.readThemeFile("style.css"), 
-        ["_404.html"] = "",
-        ["_books.html"] = "",
-        ["_status.html"] = "",
     }),
     
-    -- We process these custom tags before the main Markdown parser runs.
-    -- To prevent accidentally modifying text that just looks like a tag 
-    -- (e.g., a [TOC] written inside a code block or a URL parameter), 
-    -- we use an "Extract & Restore" pattern:
-    -- 1. Extract and hide sensitive blocks (code, URLs, HTML).
-    -- 2. Generate the actual HTML for Footnotes and TOC.
-    -- 3. Restore the hidden blocks to their original places.
-    deriveMetadata({
-        content = function (item)
-            if item.content and type(item.content) == "string" then
-                local processed_text = item.content
-                local protected_blocks = {}
-                
-                -- Helper function to store original text and insert a placeholder
-                local function protect(match)
-                    table.insert(protected_blocks, match)
-                    return "___PROTECTED_" .. #protected_blocks .. "___"
-                end
-
-                -- 1. Protect multiline code blocks (```...```)
-                processed_text = string.gsub(processed_text, "(```.-```)", protect)
-                
-                -- 2. Protect inline code snippets (`...`)
-                processed_text = string.gsub(processed_text, "(`[^`]+`)", protect)
-
-                -- 3. Protect URLs (starting with http:// or https://) to avoid breaking links
-                processed_text = string.gsub(processed_text, "(https?://%S+)", protect)
-
-                -- 4. Protect raw HTML tags to preserve attributes like href, src, etc.
-                processed_text = string.gsub(processed_text, "(<[^>]+>)", protect)
-
-                -- Safely execute Footnotes and TOC logic over unprotected text
-                processed_text = generateFootnotes(processed_text)
-                processed_text = generateTOC(processed_text)
-
-                -- Restore protected blocks to their original positions
-                local count = 1
-                while count > 0 do
-                    processed_text, count = string.gsub(processed_text, "___PROTECTED_(%d+)___", function(index)
-                        return protected_blocks[tonumber(index)]
-                    end)
-                end
-
-                return processed_text
-            end
-            return item.content
-        end
-    }),
-    
-    -- Convert markdown content into HTML
+    -- Convertir el contenido Markdown en HTML (incluye soporte nativo de notas al pie)
     processMarkdown(),
     
-    -- Skip processing for draft articles
-    omitWhen(function (item) return item.draft end),
+    -- Omitir el procesamiento de los artículos en borrador
+    omitWhen(function (item) return item.draft or item.path == "site.lua" end),
+
+    -- Asignar el tipo (article/page) a partir del frontmatter o del prefijo "_"
+    deriveMetadata({
+        type = function (item)
+            return item.type or (string.match(item.path, "^_") and "page" or "article")
+        end,
+    }, "%.html$"),
     
-    -- Apply syntax highlighting to code blocks
-    highlightSyntax(highlightSpan),
+    -- Aplicar el resaltado de sintaxis a los bloques de código (helper compartido)
+    highlightSyntax({
+        aliases = site.syntaxAliases,
+        highlightSpan = shared.highlightSpanWithLegacyTag,
+    }),
     
-    -- Calculate estimated reading time for each article
+    -- Sustituir el marcador [TOC] por el índice generado de forma nativa
+    deriveMetadata({ content = renderTableOfContents }, "%.html$"),
+    
+    -- Calcular el tiempo estimado de lectura de cada artículo
     deriveMetadata({
         readingTime = function (item)
             if not item.content then return "1 min" end
-            -- Remove HTML tags temporarily to count words accurately
+            -- Eliminar temporalmente las etiquetas HTML para contar las palabras con precisión
             local text = string.gsub(item.content, "<.->", " ")
             local _, words = string.gsub(text, "%S+", "")
-            local minutes = math.ceil(words / 200) -- Assumes an average reading speed of 200 WPM
+            local minutes = math.ceil(words / 200) -- Asume una velocidad media de lectura de 200 palabras por minuto
             if minutes < 1 then minutes = 1 end
             return minutes .. " min"
         end
+    }, "%.html$"),
+
+    -- Generar páginas de agregación (feed RSS y el índice principal)
+    -- Sólo se incluyen los elementos con type = "article"
+    aggregate("feed.xml", isArticle),
+    aggregate("index.html", isArticle),
+    
+    -- Generar páginas de índice de etiquetas/palabras clave (articles y pages)
+    createIndexes(function (keyword) return "topics/" .. keyword .. ".html" end, "keywords", isContent),
+    deriveMetadata({ title = function (item) return item.key end }, "^topics/.-%.html$"),
+
+    -- Inyectar páginas especiales después de los agregados para que no aparezcan
+    -- en el listado principal ni en el feed
+    injectFiles({
+        ["404.html"] = "",
+        ["books.html"] = "",
+        ["status.html"] = "",
     }),
 
-    -- Configure metadata for the custom 404 page
+    -- Configurar los metadatos de la página 404 personalizada
     injectMetadata({
-        title = "Pàgina no encontrada", 
+        title = "Página no encontrada", 
         date = "1970-01-01",
-    }, "^_404.html$"),
+    }, "^404%.html$"),
 
-    -- Configure metadata for the custom bookshelf page
+    -- Configurar los metadatos de la página personalizada de la estantería
     injectMetadata({
         title = "Todas las lecturas que he terminado a lo largo de mi vida",
         description = "Puedes pulsar aquellos libros que tienen alguna frase que merece ser recordada.",
-        books = booksData, -- Data from "local booksData = require("themes.books_data")"
-    }, "^_books.html$"),
-
-    -- Generate aggregation pages (RSS feed and the main index)
-    aggregate("feed.xml", "^[^_].*%.html$"),
-    aggregate("index.html", "^[^_].*%.html$"),
+        books = booksData,
+    }, "^books%.html$"),
     
-
-    -- Generate tag/keyword index pages
-    createIndexes(function (keyword) return "topics/" .. keyword .. ".html" end, "keywords", "^[^_].*%.html$"),
-    deriveMetadata({ title = function (item) return item.key end }, "^topics/.-%.html$"),
-    
--- Inject global site metadata and status into every item
+    -- Inyectar los metadatos globales del sitio y el estado en cada elemento
     injectMetadata({ site = site, status = statusData }),
     
-    -- Bind specific `.etlua` templates to their respective output files
+    -- Generar el feed con la plantilla compartida de luasmith
+    applyTemplates({ { "^feed.xml$", fs.readThemeFile("../shared/feed.etlua") } }),
+
+    -- Vincular las plantillas `.etlua` específicas a sus archivos de salida correspondientes
     applyTemplates({
         { "%.html$", fs.readThemeFile("post.etlua") },
         { "^topics/.-%.html$", fs.readThemeFile("index.etlua") },
-        { "^feed.xml$", fs.readThemeFile("feed.etlua") },
-        { "^index.html$", fs.readThemeFile("blog.etlua") },
-        { "^_books.html$", fs.readThemeFile("books.etlua") }, -- NUEVO
-        { "^_status.html$", fs.readThemeFile("status.etlua") }, -- NUEVO
-        { "^_404.html$", fs.readThemeFile("404.etlua") },
+        { "^index%.html$", fs.readThemeFile("blog.etlua") },
+        { "^books%.html$", fs.readThemeFile("books.etlua") },
+        { "^status%.html$", fs.readThemeFile("status.etlua") },
+        { "^404%.html$", fs.readThemeFile("404.etlua") },
     }),
     
-    -- Wrap all HTML pages with the main outer layout template
+    -- Envolver todas las páginas HTML con la plantilla de diseño exterior principal
     applyTemplates({ { "%.html$", fs.readThemeFile("outer.etlua") } }),
 
-    -- Rename _file.html to file.html. The underscore was used to prevent it from showing up in article lists.
-    omitWhen(function(item)
-        if item.path == "_404.html" then
-            item.path = "404.html"
-        end
-        if item.path == "_books.html" then
-            item.path = "books.html"
-        end
-        if item.path == "_status.html" then
-            item.path = "status.html"
-        end
-        return false
-    end),
-
-    -- Final validation and output writing
-    checkLinks(),
+    -- Validación final y escritura de la salida
+    checkLinks(site.checkLinks),
     writeToDestination(destination),
 }

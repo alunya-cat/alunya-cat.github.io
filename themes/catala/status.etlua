@@ -1,36 +1,10 @@
-<header class="nav-header">
-    <aside class="profile-section">
-        <a href="<%= site.url %>">
-        <div class="profile-header">
-            <div class="avatar-container">
-                <img src="https://alunya.cat/logo-b.png" alt="Alunya" class="avatar">
-            </div>
-            <div class="profile-text">
-                <h1><%= site.title %></a></h1>
-                <div class="avatar-description">
-                    El valor d'intentar-ho.
-                </div>
-            </div>
-        </div>
-        </a>
-        <div class="nav-links">
-            <a href="_usos.html">Usos</a>
-            <span class="separator">/</span>
-            <a href="_colofo.html">Colofò</a>
-            <span class="separator">/</span>
-            <a href="books.html">Lecturas</a>
-            <span class="separator">/</span>
-            <a href="status.html">Sobre mi</a>
-        </div>
-    </aside>
-</header>
 
 <div class="wrapper">
         <main>
             <div class="block">
-                <div class="section-header">Qué és Alunya?</div>
+                <div class="section-header">¿Qué es Alunya?</div>
                 <p>
-                    Alunya és el paraigua sota el qual construeixo i dono vida a les meves curiositats. Una col·lecció de projectes independents on experimento amb idees que no tenen res a veure les unes amb les altres, sense lligams ni definicions tancades.
+                    Alunya es el paraguas bajo el cual construyo y doy vida a mis curiosidades. Una colección de proyectos independientes donde experimento con ideas que no tienen nada que ver unas con otras, sin ataduras ni definiciones cerradas.
                 </p>
             </div>
             <div class="block">
@@ -47,19 +21,19 @@
             </section>
             </div>
             <div class="block">
-                <div class="section-header">Projectes personals</div>
+                <div class="section-header">Proyectos personales</div>
                 <div class="box-grid">
                     <div class="box box-tot">
                         <div class="box-header">
-                            <span>Oposicions</span>
+                            <span>Oposiciones</span>
                         </div>
                         <div class="box-content">
-                            <p>He decidit intentar-ho a causa de les millors condicions laborals dels treballadors de l'administració pública. Tinc una gran quantitat de projectes al cap, però la meva situació econòmica i conciliació laboral actual m'impedeix portar-los a terme.</p>
+                            <p>He decidido intentarlo debido a las mejores condiciones laborales de los trabajadores de la administración pública. Tengo una gran cantidad de proyectos en la cabeza, pero mi situación económica y conciliación laboral actual me impide llevarlos a cabo.</p>
                         </div>
                         <div class="status">
                             <div class="status-details">
-                                <span class="status-header">En progrés</span>
-                                <span class="status-description">Fase d'estudi</span>
+                                <span class="status-header">En progreso</span>
+                                <span class="status-description">Fase de estudio</span>
                             </div>
                             <div class="status-badge">
                                 <div class="pulsing-dot-standby"></div>
@@ -70,7 +44,7 @@
                 </div>
             </div>
             <div class="block">
-            <div class="section-header">Projectes alunya.cat</div>
+            <div class="section-header">Proyectos alunya.cat</div>
                 <div class="box-grid">
                     <div class="box box-tot">
                         <div class="box-header"><span>Actualizar listado de medios de "books_data.lua"</span>
@@ -78,7 +52,7 @@
                         <div class="status">
                             <div class="status-details">
                                 <span class="status-header">En progreso</span>
-                                <span class="status-description">Última actualizació: 08-2026</span>
+                                <span class="status-description">Última actualización: 08-2026</span>
                             </div>
                             <div class="status-badge">
                                 <div class="pulsing-dot-standby"></div>
@@ -88,15 +62,15 @@
                         <a href="books.html" target="_blank" class="box-link"></a>
                     </div>
                     <div class="box box-esq">
-                        <div class="box-header"><span>Actualizar "catalan theme" para Luasmith</span>
+                        <div class="box-header"><span>Actualizar el "tema catalán" para Luasmith</span>
                         </div>
                         <div class="box-content">
                             <p> Primero debo descargar el último binario y comprobar que todo funcione después de la refactorización. </p>
                         </div>
                         <div class="status">
                             <div class="status-details">
-                                <span class="status-header">Cancelat</span>
-                                <span class="status-description">Última actualizació: 2026</span>
+                                <span class="status-header">Cancelado</span>
+                                <span class="status-description">Última actualización: 2026</span>
                             </div>
                             <div class="status-badge">
                                 <div class="pulsing-dot-false"></div>
@@ -105,14 +79,14 @@
                         </div>
                     </div>
                     <div class="box box-dreta">
-                        <div class="box-header"><span>Refactorizar .etlua y .css de "catalan"</span></div>
+                        <div class="box-header"><span>Refactorizar .etlua y .css de "catalán"</span></div>
                         <div class="box-content">
                             <p>404.etlua / blog.etlua / books.etlua / index.etlua / outer.etlua / post.etlua / status.etlua / style.css / theme.etlua</p>
                         </div>
                         <div class="status">
                             <div class="status-details">
-                                <span class="status-header">En funcionament</span>
-                                <span class="status-description">Última actualizació: 2026</span>
+                                <span class="status-header">En funcionamiento</span>
+                                <span class="status-description">Última actualización: 2026</span>
                             </div>
                             <div class="status-badge">
                                 <div class="pulsing-dot-true"></div>
@@ -126,36 +100,3 @@
         </main>
     </div>
 
-<footer>
-<nav class="footer-nav">
-    <div class="nav-left">
-        CC BY-SA 4.0 / GPLv3
-    </div>
-
-    <div class="nav-center">
-    </div>
-
-    <div class="nav-right">
-        <input type="checkbox" class="toggle" title="Cambiar tema">
-        <a href="https://github.com/alunya-cat/alunya-cat.github.io" aria-label="Github">
-            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-            </svg>
-        </a>
-        <a href="feed.xml"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 11a9 9 0 0 1 9 9"></path>
-                <path d="M4 4a16 16 0 0 1 16 16"></path>
-                <circle cx="5" cy="19" r="1"></circle>
-            </svg></a>
-        <label class="contact-toggle">
-            <input type="checkbox"> <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-            <polyline points="22,6 12,13 2,6"></polyline>
-            </svg>
-            <span class="email-reveal" style="unicode-bidi: bidi-override; direction: rtl;">
-                <%= site.email %>
-            </span>
-        </label>
-    </div>
-</nav>
-</footer>

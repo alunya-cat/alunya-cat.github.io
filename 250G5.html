@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ca-ES">
+<html lang="es-ES">
 <head>
 <meta charset="utf-8" />
 <title>Alunya</title>
-<meta name="description" content="La meva experiència al donar-li una segona vida a un portàtil com a servidor." />
-<meta name="keywords" content="tecnologia" />
+<meta name="description" content="Mi experiencia al darle una segunda vida a un portátil como servidor." />
+<meta name="keywords" content="tecnología" />
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 <link rel="stylesheet" href="style.css" />
 <link rel="icon" href="data:," />
@@ -12,176 +12,187 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-<main>
-<header class="nav-header">
-    <aside class="profile-section">
-        <a href="https://alunya.cat/">
-        <div class="profile-header">
-            <div class="avatar-container">
-                <img src="https://alunya.cat/logo-b.png" alt="Alunya" class="avatar">
-            </div>
-            <div class="profile-text">
-                <h1>Alunya</a></h1>
-                <div class="avatar-description">
-                    El valor d'intentar-ho.
-                </div>
-            </div>
-        </div>
+<div class="app-frame">
+  <div class="window">
+    <a href="#content" class="skip-link">Saltar al contenido</a>
+    <header class="titlebar">
+      <div class="titlebar-lights">
+        <span class="traffic traffic-red" aria-hidden="true"></span>
+        <span class="traffic traffic-yellow" aria-hidden="true"></span>
+        <span class="traffic traffic-green" aria-hidden="true"></span>
+        <a class="back sketch-trigger" href="index.html" aria-label="Inicio">
+          <svg viewBox="0 0 88 44" width="88" height="44" class="sketch back-thread" style="--stroke:1.5;--n:2" aria-hidden="true" focusable="false">
+            <path d="M86 22 L79 22 C72.5 22 71 33.5 62 33.5 C53 33.5 51 10.5 42 10.5 C33 10.5 31 33.5 22 33.5 C15 33.5 14 22 10 22 L4.8 22" pathLength="100" class="mark mark-path" style="--i:0"></path>
+            <path d="M8.4 18.4 L4.8 22 L8.4 25.6" pathLength="100" class="mark mark-path" style="--i:1"></path>
+          </svg>
+          <span class="back-label">Inicio</span>
         </a>
-        <div class="nav-links">
-            <a href="_usos.html">Usos</a>
-            <span class="separator">/</span>
-            <a href="_colofo.html">Colofò</a>
-            <span class="separator">/</span>
-            <a href="books.html">Lecturas</a>
-            <span class="separator">/</span>
-            <a href="status.html">Sobre mi</a>
-        </div>
-    </aside>
-</header>
-<div class="wrapper">
+      </div>
+            <nav id="site-nav" class="nav-links" aria-label="Navegación principal">
+                <a href="usos.html">Usos</a>
+                <a href="colofon.html">Colofón</a>
+                <a href="books.html">Lecturas</a>
+                <a href="status.html">Sobre mi</a>
+              </nav>
+      <button class="titlebar-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+            <a class="titlebar-logo" href="https://alunya.cat/" aria-label="Alunya">
+        <img src="https://alunya.cat/logo.png" alt="Alunya">
+      </a>
+    </header>
+    <main id="content" tabindex="-1" class="window-body">
+      <div class="wrapper post-wrapper">
         <main>
-            <div class="block">
-                <h1 class="post-title">Configuració de l&#039;HP 250 G5</h1>
-                <p class="post-description">La meva experiència al donar-li una segona vida a un portàtil com a servidor.</p>
-                <div class="post-meta">
-                    <time datetime="2026-01-30">30 de gener de 2026</time>
-                    · 26 min
-                    · <span style="float:none;">(Actualitzat el 2026-02-26)</span>
-                    · <a href="topics/tecnologia.html">#tecnologia</a>
+            <div class="block post-block">
+                <header class="post-header">
+                    <h1 class="post-title">Configuración de la HP 250 G5</h1>
+                    
+                    <p class="post-description">Mi experiencia al darle una segunda vida a un portátil como servidor.</p>
+                    
+                    <div class="post-meta">
+                        <time datetime="2026-01-30">30 de enero de 2026</time>
+                        · 27 min
+                        · <span style="float:none;">(Actualizado el 2026-02-26)</span>
+                        · <a href="topics/tecnología.html">#tecnología</a>
 
-                </div>
+                    </div>
+                </header>
                 <hr>
-                <div id="toc" class="toc-container">
-  <p class="toc-title">Continguts</p>
-  <ul>
-<li class="toc-h2"><a href="#1-elecció-del-servidor">1. Elecció del servidor</a></li>
-<li class="toc-h2"><a href="#2-instal·lació-i-configuració-del-sistema-operatiu">2. Instal·lació i configuració del sistema operatiu</a></li>
-<li class="toc-h3"><a href="#21-treballar-amb-la-tapa-tancada">2.1. Treballar amb la tapa tancada</a></li>
-<li class="toc-h3"><a href="#22-treballar-amb-la-pantalla-apagada">2.2. Treballar amb la pantalla apagada</a></li>
-<li class="toc-h2"><a href="#3-connexió-ssh-amb-el-servidor">3. Connexió SSH amb el servidor</a></li>
-<li class="toc-h2"><a href="#4-gestionant-els-nostres-serveis">4. Gestionant els nostres serveis</a></li>
-<li class="toc-h2"><a href="#5-còpies-de-seguretat-clonezilla">5. Còpies de seguretat (CloneZilla)</a></li>
-<li class="toc-h2"><a href="#6-conclusions-i-diagrama">6. Conclusions i diagrama</a></li>
-<li class="toc-h2"><a href="#7-contenidors-docker">7. Contenidors Docker</a></li>
-<li class="toc-h3"><a href="#adguard-home-3000">Adguard Home ~ :3000</a></li>
-<li class="toc-h4"><a href="#configuració-dadguard-home">Configuració d'Adguard Home</a></li>
-<li class="toc-h3"><a href="#freshrss-8080">FreshRSS ~ :8080</a></li>
-<li class="toc-h3"><a href="#bentopdf-8081">BentoPDF ~ :8081</a></li>
-<li class="toc-h3"><a href="#trip-8082">Trip ~ :8082</a></li>
-<li class="toc-h3"><a href="#tasktrove-8083">TaskTrove ~ :8083</a></li>
-<li class="toc-h3"><a href="#eigenfocus-8084">Eigenfocus ~ :8084</a></li>
-<li class="toc-h3"><a href="#metube-8085">MeTube ~ :8085</a></li>
-<li class="toc-h3"><a href="#languagetool-8086">LanguageTool ~ :8086</a></li>
-<li class="toc-h3"><a href="#yamtrack-8087">YamTrack ~ :8087</a></li>
-<li class="toc-h3"><a href="#lubelogger-8088">LubeLogger ~ :8088</a></li>
-<li class="toc-h3"><a href="#mazanoke-8089">Mazanoke ~ :8089</a></li>
-<li class="toc-h3"><a href="#scrutiny-8090">Scrutiny ~ :8090</a></li>
-<li class="toc-h3"><a href="#filewizard-8092">Filewizard ~ :8092</a></li>
-<li class="toc-h3"><a href="#dashdot-8093">Dashdot ~ :8093</a></li>
-<li class="toc-h3"><a href="#mafl-8094">Mafl ~ :8094</a></li>
-<li class="toc-h3"><a href="#haus-8095">Haus ~ :8095</a></li>
-<li class="toc-h3"><a href="#changedetection-5555">ChangeDetection ~ :5555</a></li>
-<li class="toc-h3"><a href="#mealie-9925">Mealie ~ :9925</a></li>
-  </ul>
+                <div class="post-body">
+                    <div id="toc" class="toc-container">
+<nav class="toc-nav" aria-label="Tabla de contenidos">
+<div class="toc-level">
+<div class="toc-item"><a href="#1-eleccin-del-servidor" class="toc-link">1. Elección del servidor</a></div>
+<div class="toc-item"><a href="#2-instalacin-y-configuracin-del-sistema-operativo" class="toc-link">2. Instalación y configuración del sistema operativo</a></div>
+<div class="toc-level">
+<div class="toc-item"><a href="#21-trabajar-con-la-tapa-cerrada" class="toc-link">2.1. Trabajar con la tapa cerrada</a></div>
+<div class="toc-item"><a href="#22-trabajar-con-la-pantalla-apagada" class="toc-link">2.2. Trabajar con la pantalla apagada</a></div>
 </div>
-<p>En aquest article vull compartir l'experiència i els motius que m'han portat a transformar un portàtil sense cap utilitat prèvia a ser el meu propi servidor, així com els seus avantatges i inconvenients que m'ha portat aquesta decisió.</p>
-<p>Com molts de nosaltres que fem servir serveis al núvol com el correu electrònic, l'emmagatzematge de fitxers, les fotos, etcètera, vaig començar a buscar maneres de reduir la meva dependència de Google. En particular, em preocupava que si Google algun dia decidís tancar o canviar els seus termes de servei, perdés l'accés a les meves dades. Tanmateix, el meu desig d'estar menys dependent no es limitava només a Google, sinó també a altres serveis de tercers.</p>
-<p>Avui puc dir amb orgull que he «des-googlitzat» la meva vida digital. Allotjo el meu propi servidor de calendari i diari, a més de gestionar els meus documents, fotos, vídeos i altres serveis.</p>
-<p>Sóc (relativament) el propietari de la meva informació personal i, tot i que podria haver optat per un servidor autoallotjat per al meu correu electrònic, vaig triar seguir utilitzant els serveis de Google per comoditat més que per cap altra cosa.</p>
+<div class="toc-item"><a href="#3-conexin-ssh-con-el-servidor" class="toc-link">3. Conexión SSH con el servidor</a></div>
+<div class="toc-item"><a href="#4-gestionando-nuestros-servicios" class="toc-link">4. Gestionando nuestros servicios</a></div>
+<div class="toc-item"><a href="#5-copias-de-seguridad-clonezilla" class="toc-link">5. Copias de seguridad (CloneZilla)</a></div>
+<div class="toc-item"><a href="#6-conclusiones-y-diagrama" class="toc-link">6. Conclusiones y diagrama</a></div>
+<div class="toc-item"><a href="#7-contenedores-docker" class="toc-link">7. Contenedores Docker</a></div>
+<div class="toc-level">
+<div class="toc-item"><a href="#adguard-home--3000" class="toc-link">Adguard Home ~ :3000</a></div>
+<div class="toc-level">
+<div class="toc-item"><a href="#configuracin-de-adguard-home" class="toc-link">Configuración de Adguard Home</a></div>
+</div>
+<div class="toc-item"><a href="#freshrss--8080" class="toc-link">FreshRSS ~ :8080</a></div>
+<div class="toc-item"><a href="#bentopdf--8081" class="toc-link">BentoPDF ~ :8081</a></div>
+<div class="toc-item"><a href="#trip--8082" class="toc-link">Trip ~ :8082</a></div>
+<div class="toc-item"><a href="#tasktrove--8083" class="toc-link">TaskTrove ~ :8083</a></div>
+<div class="toc-item"><a href="#eigenfocus--8084" class="toc-link">Eigenfocus ~ :8084</a></div>
+<div class="toc-item"><a href="#metube--8085" class="toc-link">MeTube ~ :8085</a></div>
+<div class="toc-item"><a href="#languagetool--8086" class="toc-link">LanguageTool ~ :8086</a></div>
+<div class="toc-item"><a href="#yamtrack--8087" class="toc-link">YamTrack ~ :8087</a></div>
+<div class="toc-item"><a href="#lubelogger--8088" class="toc-link">LubeLogger ~ :8088</a></div>
+<div class="toc-item"><a href="#mazanoke--8089" class="toc-link">Mazanoke ~ :8089</a></div>
+<div class="toc-item"><a href="#scrutiny--8090" class="toc-link">Scrutiny ~ :8090</a></div>
+<div class="toc-item"><a href="#filewizard--8092" class="toc-link">Filewizard ~ :8092</a></div>
+<div class="toc-item"><a href="#dashdot--8093" class="toc-link">Dashdot ~ :8093</a></div>
+<div class="toc-item"><a href="#mafl--8094" class="toc-link">Mafl ~ :8094</a></div>
+<div class="toc-item"><a href="#haus--8095" class="toc-link">Haus ~ :8095</a></div>
+<div class="toc-item"><a href="#changedetection--5555" class="toc-link">ChangeDetection ~ :5555</a></div>
+<div class="toc-item"><a href="#mealie--9925" class="toc-link">Mealie ~ :9925</a></div>
+</div>
+</div>
+
+</nav>
+</div>
+<div class="post-content">
+
+<p>En este artículo quiero compartir la experiencia y los motivos que me han llevado a transformar un portátil sin ninguna utilidad previa en mi propio servidor, así como las ventajas e inconvenientes que me ha traído esta decisión.</p>
+<p>Como muchos de nosotros que utilizamos servicios en la nube como el correo electrónico, el almacenamiento de archivos, las fotos, etcétera, empecé a buscar formas de reducir mi dependencia de Google. En particular, me preocupaba que, si Google decidiera algún día cerrar o cambiar sus términos de servicio, perdiera el acceso a mis datos. Sin embargo, mi deseo de ser menos dependiente no se limitaba solo a Google, sino también a otros servicios de terceros.</p>
+<p>Hoy puedo decir con orgullo que he «des-googleizado» mi vida digital. Alojo mi propio servidor de calendario y diario, además de gestionar mis documentos, fotos, vídeos y otros servicios.</p>
+<p>Soy (relativamente) el propietario de mi información personal y, aunque podría haber optado por un servidor autoalojado para mi correo electrónico, elegí seguir utilizando los servicios de Google por comodidad más que por cualquier otra cosa.</p>
 <blockquote>
-<p>En un futur m'agradaria tindre automatitzada les còpies de seguretat de les dades en comptes d'anar fent còpies esporàdiques seguint la norma 3-2-1 <em>(3 còpies en 2 sistemes diferents i 1 d'ells fora del meu abast)</em>.</p>
+<p>En el futuro me gustaría tener automatizadas las copias de seguridad de los datos en lugar de ir haciendo copias esporádicas siguiendo la norma 3-2-1 <em>(3 copias en 2 sistemas diferentes y 1 de ellas fuera de mi alcance)</em>.</p>
 </blockquote>
-<p><a id="1-elecció-del-servidor"></a></p>
-<h2 id="1-elecci-del-servidor-">1. Elecció del servidor <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h2>
-<p>El cost de muntar un servidor domèstic depèn del tipus de servidor que muntis i dels serveis que vulguis instal·lar. En el meu cas, vaig muntar un servidor en un portàtil que tenia la bateria i un parell de tecles trencades, així que el meu cost d'adquisició és zero.
-També és important tenir en compte no només el cost del maquinari, sinó també el consum elèctric del servidor (el portàtil consumeix entre 8W i 15W <em>-sense tindre en compte el consum dels discs durs adicionals-</em>).</p>
-<p>Si ho mires des de la perspectiva que en autoallotjar certs serveis pots estalviar en quotes de subscripció com les de Google Drive o OneDrive, la inversió comença a tenir sentit.</p>
-<p>El portàtil trencat del qual us parlava és un <strong>HP 250 G5</strong> de 2017 amb el processador i3-5005U i 8GB DDR3L de RAM.</p>
-<p><a id="2-instal·lació-i-configuració-del-sistema-operatiu"></a></p>
-<h2 id="2-installaci-i-configuraci-del-sistema-operatiu-">2. Instal·lació i configuració del sistema operatiu <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h2>
-<p>M'he decantat per Debian bàsicament perquè m'agrada la seva filosofia i fa anys que utilitzo la seva branca <em>testing</em> com a ordinador personal. Prefereix-ho estalviar-me el procés d'instal·lació del sistema operatiu, però bàsicament és crear un USB <em>bootable</em> amb l'ISO de Debian, utilitzar tot el disc dur pel sistema sense complicacions de particions, seleccionar l'opció del servidor SSH perquè s'instal·li i l'entorn gràfic que vulguem (tot i que posteriorment el desactivarem).</p>
-<p><a id="21-treballar-amb-la-tapa-tancada"></a></p>
-<h3 id="21-treballar-amb-la-tapa-tancada-">2.1. Treballar amb la tapa tancada <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Com no volem que l'ordinador s'apagui quan tanquem la tapa hem d'editar la configuració de <em>logind</em>:</p>
+<h2 id="1-eleccin-del-servidor">1. Elección del servidor</h2>
+<p>El coste de montar un servidor doméstico depende del tipo de servidor que montes y de los servicios que quieras instalar. En mi caso, monté un servidor en un portátil que tenía la batería y un par de teclas rotas, así que mi coste de adquisición es cero.
+También es importante tener en cuenta no solo el coste del hardware, sino también el consumo eléctrico del servidor (el portátil consume entre 8 W y 15 W <em>—sin tener en cuenta el consumo de los discos duros adicionales—</em>).</p>
+<p>Si lo miras desde la perspectiva de que al autoalojar ciertos servicios puedes ahorrar en cuotas de suscripción como las de Google Drive o OneDrive, la inversión empieza a tener sentido.</p>
+<p>El portátil roto del que os hablaba es un <strong>HP 250 G5</strong> de 2017 con el procesador i3-5005U y 8 GB DDR3L de RAM.</p>
+<h2 id="2-instalacin-y-configuracin-del-sistema-operativo">2. Instalación y configuración del sistema operativo</h2>
+<p>Me he decantado por Debian básicamente porque me gusta su filosofía y llevo años utilizando su rama <em>testing</em> como ordenador personal. Prefiero ahorrarme el proceso de instalación del sistema operativo, pero básicamente consiste en crear un USB <em>bootable</em> con la ISO de Debian, utilizar todo el disco duro para el sistema sin complicaciones de particiones, seleccionar la opción del servidor SSH para que se instale y el entorno gráfico que queramos (aunque posteriormente lo desactivaremos).</p>
+<h3 id="21-trabajar-con-la-tapa-cerrada">2.1. Trabajar con la tapa cerrada</h3>
+<p>Como no queremos que el ordenador se apague cuando cerramos la tapa, tenemos que editar la configuración de <em>logind</em>:</p>
 <pre><code class="language-bash"><span class="hl-identifier">sudo</span> <span class="hl-identifier">nano</span> <span class="hl-default">/</span><span class="hl-identifier">etc</span><span class="hl-default">/</span><span class="hl-identifier">systemd</span><span class="hl-default">/</span><span class="hl-identifier">logind</span><span class="hl-default">.</span><span class="hl-identifier">conf</span>
 </code></pre>
-<p>En aquesta busquem la línia que diu <code>#HandleLidSwitch=suspend</code> i traiem <strong>#</strong> i canviem el <strong>suspend</strong> per <strong>ignore</strong>. Un cop fet, guardem (<em>Ctrl+O</em>) i sortim (<em>Ctrl+X</em>).</p>
-<p><a id="22-treballar-amb-la-pantalla-apagada"></a></p>
-<h3 id="22-treballar-amb-la-pantalla-apagada-">2.2. Treballar amb la pantalla apagada <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Per maximitzar l'estalvi d'electricitat desactivarem la pantalla al cap de pocs segons que el sistema s'inici. Per fer-ho editem el <strong>GRUB</strong> amb:</p>
+<p>En ella buscamos la línea que dice <code>#HandleLidSwitch=suspend</code>, quitamos <strong>#</strong> y cambiamos <strong>suspend</strong> por <strong>ignore</strong>. Una vez hecho, guardamos (<em>Ctrl+O</em>) y salimos (<em>Ctrl+X</em>).</p>
+<h3 id="22-trabajar-con-la-pantalla-apagada">2.2. Trabajar con la pantalla apagada</h3>
+<p>Para maximizar el ahorro de electricidad desactivaremos la pantalla a los pocos segundos de que el sistema se inicie. Para ello editamos <strong>GRUB</strong> con:</p>
 <pre><code class="language-bash"><span class="hl-identifier">sudo</span> <span class="hl-identifier">nano</span> <span class="hl-default">/</span><span class="hl-identifier">etc</span><span class="hl-default">/</span><span class="hl-identifier">default</span><span class="hl-default">/</span><span class="hl-identifier">grub</span>
 </code></pre>
-<p>Seguidament, busquem la línia <code>GRUB_CMDLINE_LINUX_DEFAULT</code> i li afegim <code>consoleblank=30</code> perquè s'apagui al cap de 30 segons. Quedant la configuració del GRUB tal que així:</p>
+<p>A continuación, buscamos la línea <code>GRUB_CMDLINE_LINUX_DEFAULT</code> y le añadimos <code>consoleblank=30</code> para que se apague a los 30 segundos. Quedando la configuración de GRUB así:</p>
 <pre><code class="language-bash"><span class="hl-variable">GRUB_CMDLINE_LINUX_DEFAULT</span><span class="hl-operator">=</span><i class="hl-string">&quot;quiet consoleblank=30&quot;</i>
 </code></pre>
-<p>Guardem (<em>Ctrl+O</em>) i sortim (<em>Ctrl+X</em>). Per actualitzar el GRUB fem <code>sudo update-grub</code> i reiniciem l'ordinador (<code>sudo reboot</code>).</p>
-<p><a id="3-connexió-ssh-amb-el-servidor"></a></p>
-<h2 id="3-connexi-ssh-amb-el-servidor-">3. Connexió SSH amb el servidor <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h2>
-<p>Un cop tenim el portàtil configurat és hora de connectar-se mitjançant un ordinador per poder portar a terme les tasques més fàcilment, però si deixem que el rúter assigni al portàtil una IP aleatòria cada cop que aquest és reinici, un dia ens modificaran la IP i ens serà impossible accedir als nostres serveis.</p>
-<p>Abans d'escriure res, hem de saber com Debian anomena el nostre cable de xarxa. Executem això a la terminal:</p>
+<p>Guardamos (<em>Ctrl+O</em>) y salimos (<em>Ctrl+X</em>). Para actualizar GRUB ejecutamos <code>sudo update-grub</code> y reiniciamos el ordenador (<code>sudo reboot</code>).</p>
+<h2 id="3-conexin-ssh-con-el-servidor">3. Conexión SSH con el servidor</h2>
+<p>Una vez tenemos el portátil configurado, es hora de conectarse mediante un ordenador para poder llevar a cabo las tareas más fácilmente, pero si dejamos que el router asigne al portátil una IP aleatoria cada vez que este se reinicia, un día nos cambiarán la IP y nos será imposible acceder a nuestros servicios.</p>
+<p>Antes de escribir nada, tenemos que saber cómo llama Debian a nuestro cable de red. Ejecutamos esto en la terminal:</p>
 <pre><code class="language-bash"><span class="hl-identifier">ip</span> <span class="hl-default">-c</span> <span class="hl-identifier">link</span> <span class="hl-identifier">show</span>
 </code></pre>
-<p>Veurem una llista:</p>
+<p>Veremos una lista:</p>
 <ol>
-<li>Ignorem <code>lo</code> (Loopback).</li>
-<li>Ignorem els que diuen <code>docker0</code>, <code>br-xxxx</code> o <code>vethxxxx</code> (són de Docker si ja l'hem instal·lat).</li>
-<li>El nostre cable de xarxa tindrà un nom estrany com ara <strong><code>enp3s0</code></strong>, <strong><code>eth0</code></strong>, <strong><code>eno1</code></strong> o <strong><code>wlp2s0</code></strong> (si és Wi-Fi).</li>
+<li>Ignoramos <code>lo</code> (Loopback).</li>
+<li>Ignoramos los que dicen <code>docker0</code>, <code>br-xxxx</code> o <code>vethxxxx</code> (son de Docker si ya lo hemos instalado).</li>
+<li>Nuestro cable de red tendrá un nombre extraño como <strong><code>enp3s0</code></strong>, <strong><code>eth0</code></strong>, <strong><code>eno1</code></strong> o <strong><code>wlp2s0</code></strong> (si es Wi-Fi).</li>
 </ol>
-<p>Apuntem aquest últim nom i modificarem l'arxiu que s'encarrega d'administrar les xarxes: <code>sudo nmtui</code>. Veurem una eina gràfica a la terminal i utilitzant les fletxes del teclat:</p>
+<p>Apuntamos este último nombre y modificaremos el archivo que se encarga de administrar las redes: <code>sudo nmtui</code>. Veremos una herramienta gráfica en la terminal y, utilizando las flechas del teclado:</p>
 <ul>
-<li>Seleccionem <strong>&quot;Edita una connexió&quot;</strong> i premem Retorn.</li>
-<li>Seleccionem la nostra connexió per cable (normalment anomenada &quot;Connexió amb cable 1&quot; o el nom de la vostra targeta <code>enp...</code>). Premem Retorn.</li>
-<li>Ens desplacem cap avall fins a <strong>Configuració d'IPv4</strong>.</li>
-<li>Canviem <code>&lt;Automatic&gt;</code> per a <strong><Manual></strong>.</li>
-<li>Fem clic a <strong><Show></strong> per mostrar les opcions.<ul>
-<li><strong>Adreces:</strong> Introduïm <code>192.168.0.19/24</code> (el <code>/24</code> és important, us estalvia haver d'introduir la màscara).</li>
-<li><strong>Porta d'enllaç:</strong> <code>192.168.0.1</code></li>
-<li><strong>Servidors DNS:</strong> <code>1.1.1.1</code></li>
-<li>Ens desplacem fins a la part inferior i seleccionem <strong><Accept></strong>.</li>
+<li>Seleccionamos <strong>&quot;Editar una conexión&quot;</strong> y pulsamos Intro.</li>
+<li>Seleccionamos nuestra conexión por cable (normalmente llamada &quot;Conexión cableada 1&quot; o el nombre de vuestra tarjeta <code>enp...</code>). Pulsamos Intro.</li>
+<li>Nos desplazamos hacia abajo hasta <strong>Configuración de IPv4</strong>.</li>
+<li>Cambiamos <code>&lt;Automatic&gt;</code> por <strong><Manual></strong>.</li>
+<li>Hacemos clic en <strong><Show></strong> para mostrar las opciones.<ul>
+<li><strong>Direcciones:</strong> Introducimos <code>192.168.0.19/24</code> (el <code>/24</code> es importante, os ahorra tener que introducir la máscara).</li>
+<li><strong>Puerta de enlace:</strong> <code>192.168.0.1</code></li>
+<li><strong>Servidores DNS:</strong> <code>1.1.1.1</code></li>
+<li>Nos desplazamos hasta la parte inferior y seleccionamos <strong><Aceptar></strong>.</li>
 </ul>
 </li>
-<li>Tanquem el menú (<code>&lt;Back&gt;</code> -&gt; <code>&lt;Exit&gt;</code>).</li>
+<li>Cerramos el menú (<code>&lt;Back&gt;</code> -&gt; <code>&lt;Exit&gt;</code>).</li>
 </ul>
-<p>Ara que l'hem configurat, reiniciem la connexió de manera segura:</p>
+<p>Ahora que la hemos configurado, reiniciamos la conexión de forma segura:</p>
 <pre><code class="language-bash"><span class="hl-identifier">sudo</span> <span class="hl-identifier">nmcli</span> <span class="hl-identifier">connection</span> <span class="hl-identifier">reload</span>
 <span class="hl-identifier">sudo</span> <span class="hl-identifier">nmcli</span> <span class="hl-identifier">networking</span> <span class="hl-identifier">off</span> <span class="hl-operator">&amp;</span><span class="hl-operator">&amp;</span> <span class="hl-identifier">sudo</span> <span class="hl-identifier">nmcli</span> <span class="hl-identifier">networking</span> <span class="hl-identifier">on</span>
 </code></pre>
-<p>O simplement reiniciem el servidor (<code>sudo reboot</code>) i comprovem que l'IP del nostre servidor és la que hem posat amb <code>ip addr show YOUR_INTERFACE</code>. Per connectar-nos amb el servidor mitjançant SSH posarem a la terminal de l'ordinador principal <code>ssh usuari@IP</code>.</p>
-<p><a id="4-gestionant-els-nostres-serveis"></a></p>
-<h2 id="4-gestionant-els-nostres-serveis-">4. Gestionant els nostres serveis <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h2>
-<p>Per la seva gestió he decidit utilitzar Docker i els seus contenidors. Per la instal·lació de Docker Engine, crec que és millor us guieu per la pàgina web oficial de (Docker)[<a href="https://docs.docker.com/engine/install/debian/#install-using-the-repository">https://docs.docker.com/engine/install/debian/#install-using-the-repository</a>].</p>
-<p>A l'hora de gestionar a mi m'agrada organitzat els projectes dintre de carpetes i per fer-ho normalment faig <code>cd docker</code> i <code>mkdir projecte</code>. Seguidament <code>cd projecte</code> i <code>nano docker-compose.yml</code>.</p>
+<p>O simplemente reiniciamos el servidor (<code>sudo reboot</code>) y comprobamos que la IP de nuestro servidor es la que hemos puesto con <code>ip addr show YOUR_INTERFACE</code>. Para conectarnos con el servidor mediante SSH escribiremos en la terminal del ordenador principal <code>ssh usuario@IP</code>.</p>
+<h2 id="4-gestionando-nuestros-servicios">4. Gestionando nuestros servicios</h2>
+<p>Para su gestión he decidido utilizar Docker y sus contenedores. Para la instalación de Docker Engine, creo que es mejor que os guiéis por la página web oficial de <a href="https://docs.docker.com/engine/install/debian/#install-using-the-repository">Docker</a>.</p>
+<p>A la hora de gestionar, a mí me gusta organizar los proyectos dentro de carpetas y para ello normalmente hago <code>cd docker</code> y <code>mkdir proyecto</code>. A continuación, <code>cd proyecto</code> y <code>nano docker-compose.yml</code>.</p>
 <blockquote>
-<p><em>El contingut de <strong>docker-compose.yml</strong> de cada projecte serà detallat en els següents apartats.</em></p>
+<p><em>El contenido de <strong>docker-compose.yml</strong> de cada proyecto se detallará en los siguientes apartados.</em></p>
 </blockquote>
-<p>Alguns comandaments que faig servir normalment són:</p>
+<p>Algunos comandos que utilizo normalmente son:</p>
 <ul>
-<li><code>docker compose up -d</code> per començar un projecte nou.</li>
-<li><code>docker ps</code> per veure quins projectes s'estn executant.</li>
-<li><code>docker container list</code> per veure tots els contenidors que tenen un projecte establert.</li>
-<li><code>docker container start/stop projecte</code> per iniciar o aturar un projecte.</li>
+<li><code>docker compose up -d</code> para empezar un proyecto nuevo.</li>
+<li><code>docker ps</code> para ver qué proyectos se están ejecutando.</li>
+<li><code>docker container list</code> para ver todos los contenedores que tienen un proyecto establecido.</li>
+<li><code>docker container start/stop proyecto</code> para iniciar o detener un proyecto.</li>
 </ul>
-<p><a id="5-còpies-de-seguretat-clonezilla"></a></p>
-<h2 id="5-cpies-de-seguretat-clonezilla-">5. Còpies de seguretat (CloneZilla) <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h2>
-<p>Ara ens trobem amb la part més important d'un servidor; les còpies de seguretat.
-Personalment utilitzo <strong>Clonezilla</strong> i las faig mensualment.</p>
-<p>Clonezilla, per defecte, guarda la mida del disc d'origen en les metadades de la imatge creada com a còpia de seguretat. Si fem una còpia d'un disc de 1TB (tot i que només s'utilitzin 100GB) no podrem restaurar-la en un disc d'una mida menor. Per evitar aquest conflicte podem:</p>
+<h2 id="5-copias-de-seguridad-clonezilla">5. Copias de seguridad (CloneZilla)</h2>
+<p>Ahora nos encontramos con la parte más importante de un servidor: las copias de seguridad.
+Personalmente utilizo <strong>Clonezilla</strong> y las hago mensualmente.</p>
+<p>Clonezilla, por defecto, guarda el tamaño del disco de origen en los metadatos de la imagen creada como copia de seguridad. Si hacemos una copia de un disco de 1 TB (aunque solo se utilicen 100 GB), no podremos restaurarla en un disco de menor tamaño. Para evitar este conflicto podemos:</p>
 <ul>
-<li>Restaurar-ho en un disc amb la mateixa capacitat o superior (però potser entren en una espiral d'augment de mides).</li>
-<li>Fraccionar el disc amb anterioritat i ficar una part del disc com a <em>no assignada</em>.</li>
+<li>Restaurarla en un disco con la misma capacidad o superior (pero quizá entren en una espiral de aumento de tamaños).</li>
+<li>Fraccionar el disco con anterioridad y dejar una parte del disco como <em>no asignada</em>.</li>
 </ul>
-<p>Un cop tenim l'ISO de Clonezilla en un USB, seguim les següents passes per fer una còpia de seguretat:</p>
+<p>Una vez tenemos la ISO de Clonezilla en un USB, seguimos los siguientes pasos para hacer una copia de seguridad:</p>
 <ol>
-<li>Preparació.</li>
+<li>Preparación.</li>
 </ol>
 <ul>
-<li><strong>Pantalla d'inici:</strong> Triem la primera opció (VGA 800x600 o per defecte).</li>
+<li><strong>Pantalla de inicio:</strong> Elegimos la primera opción (VGA 800x600 o por defecto).</li>
 <li><strong>Idioma:</strong> <code>es_ES.UTF-8 Spanish</code>.</li>
-<li><strong>Teclat:</strong> <code>Don't touch keymap</code>.</li>
-<li><strong>Menú d'inici:</strong> Aquí és on canvia la cosa. <strong>No triem &quot;Start Clonezilla&quot;</strong>.<ul>
-<li>Triem: <strong><code>Enter_shell</code></strong>.</li>
-<li>Premem <code>2</code> (o Enter) per entrar a la terminal.</li>
+<li><strong>Teclado:</strong> <code>Don&#x27;t touch keymap</code> (No tocar el mapa de teclado).</li>
+<li><strong>Menú de inicio:</strong> Aquí es donde cambia la cosa. <strong>No elegimos &quot;Start Clonezilla&quot;</strong> (Iniciar Clonezilla).<ul>
+<li>Elegimos: <strong><code>Enter_shell</code></strong>.</li>
+<li>Pulsamos <code>2</code> (o Intro) para entrar en la terminal.</li>
 </ul>
 </li>
 </ul>
@@ -189,77 +200,74 @@ Personalment utilitzo <strong>Clonezilla</strong> i las faig mensualment.</p>
 <li>Configurar SSH.</li>
 </ol>
 <ul>
-<li>Fer-te root: <code>sudo -i</code>.</li>
-<li>Configurar la meva IP manualment: <code>ip address add 192.168.1.20/24 dev eth0</code>.
-<em>Nota: Verifica primer el nom de la teva targeta de xarxa amb l'ordre <code>ifconfig</code> (pot ser eth0, enp3s0, etc.).</em></li>
-<li>Configurar la contrasenya per a l'usuari &quot;user&quot; (necessària per a iniciar sessió per SSH): <code>passwd user</code>.</li>
-<li>Iniciar el servei SSH: <code>systemctl start ssh</code>.</li>
+<li>Hacerse root: <code>sudo -i</code>.</li>
+<li>Configurar mi IP manualmente: <code>ip address add 192.168.1.20/24 dev eth0</code>.
+<em>Nota: Verifica primero el nombre de tu tarjeta de red con el comando <code>ifconfig</code> (puede ser eth0, enp3s0, etc.).</em></li>
+<li>Configurar la contraseña para el usuario &quot;user&quot; (necesaria para iniciar sesión por SSH): <code>passwd user</code>.</li>
+<li>Iniciar el servicio SSH: <code>systemctl start ssh</code>.</li>
 </ul>
 <ol start="3">
-<li>Connexió SSH.</li>
+<li>Conexión SSH.</li>
 </ol>
 <ul>
-<li>Dintre d'una terminal: <code>ssh user@192.168.1.20</code>.</li>
-<li>Iniciem la configuració de Clonezilla: <code>start clonezilla</code>.</li>
+<li>Dentro de una terminal: <code>ssh user@192.168.1.20</code>.</li>
+<li>Iniciamos la configuración de Clonezilla: <code>start clonezilla</code>.</li>
 </ul>
 <ol start="4">
-<li>Configuració de Clonezilla.</li>
+<li>Configuración de Clonezilla.</li>
 </ol>
 <ul>
-<li><strong>Modo:</strong> <code>device-image</code> (Disco/Partició a imatge).</li>
-<li><strong>Muntatge:</strong> <code>local_dev</code> (Muntar dispositiu local). Et demanarà que prems <code>Enter</code> per escanejar els USB.</li>
-<li><strong>Selecció de la destinació:</strong> Veuràs una llista de discs. Busca el teu <strong>disc extern USB</strong>.</li>
-<li><strong>Directori:</strong> Trieu el directori arrel <code>/</code>.</li>
-<li><strong>Modo d'execució:</strong> <code>Beginner</code> (Principiant).</li>
-<li><strong>Acció:</strong> <code>savedisk</code> (Guardar el disc local com a imatge).</li>
-<li><strong>Nom:</strong> Escriviu el nom (p. ex.: <code>backup-server-HP250</code>).</li>
-<li><strong>Origen:</strong> Seleccioneu el <strong>Disc intern de 450 GB</strong> (sda).</li>
-<li><strong>Compressió:</strong> Al triar el mode <em>Beginner</em> s'aplicarà automàticament (normalment zstd).</li>
-<li><strong>Comprovació:</strong> <code>sfsck</code> (Saltar la comprovació del sistema de fitxers d'origen / Skip checking source fs).</li>
-<li><strong>Xifratge:</strong> <code>senc</code> (Sense xifrar).</li>
-<li><strong>Acció en finalitzar:</strong> <code>poweroff</code> (Apagar) o <code>reboot</code>.</li>
+<li><strong>Modo:</strong> <code>device-image</code> (Disco/Partición a imagen).</li>
+<li><strong>Montaje:</strong> <code>local_dev</code> (Montar dispositivo local). Te pedirá que pulses <code>Enter</code> para escanear los USB.</li>
+<li><strong>Selección del destino:</strong> Verás una lista de discos. Busca tu <strong>disco externo USB</strong>.</li>
+<li><strong>Directorio:</strong> Elegid el directorio raíz <code>/</code>.</li>
+<li><strong>Modo de ejecución:</strong> <code>Beginner</code> (Principiante).</li>
+<li><strong>Acción:</strong> <code>savedisk</code> (Guardar el disco local como imagen).</li>
+<li><strong>Nombre:</strong> Escribid el nombre (p. ej.: <code>backup-server-HP250</code>).</li>
+<li><strong>Origen:</strong> Seleccionad el <strong>disco interno de 450 GB</strong> (sda).</li>
+<li><strong>Compresión:</strong> Al elegir el modo <em>Beginner</em> se aplicará automáticamente (normalmente zstd).</li>
+<li><strong>Comprobación:</strong> <code>sfsck</code> (Omitir la comprobación del sistema de archivos de origen).</li>
+<li><strong>Cifrado:</strong> <code>senc</code> (Sin cifrar).</li>
+<li><strong>Acción al finalizar:</strong> <code>poweroff</code> (Apagar) o <code>reboot</code>.</li>
 </ul>
-<p><a id="6-conclusions-i-diagrama"></a></p>
-<h2 id="6-conclusions-i-diagrama-">6. Conclusions i diagrama <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h2>
-<p>Una de les grans lliçons de crear i mantenir un servidor domèstic és que has de tenir ganes d'aprendre i, sobretot, temps. Al llarg del procés, segur que et trobaràs amb problemes tècnics o necessitaràs adquirir coneixements que abans no tenies.</p>
-<p>La millor part és que, passi el temps que passi, sempre estaràs aprenent alguna cosa nova. Ja sigui una actualització, un pegat de seguretat o un canvi de maquinari, sempre hi haurà alguna cosa per investigar i aprendre. Això és el que fa que el procés sigui tan interessant i gratificant, però també exigent.</p>
+<h2 id="6-conclusiones-y-diagrama">6. Conclusiones y diagrama</h2>
+<p>Una de las grandes lecciones de crear y mantener un servidor doméstico es que tienes que tener ganas de aprender y, sobre todo, tiempo. A lo largo del proceso, seguro que te encontrarás con problemas técnicos o necesitarás adquirir conocimientos que antes no tenías.</p>
+<p>La mejor parte es que, pase el tiempo que pase, siempre estarás aprendiendo algo nuevo. Ya sea una actualización, un parche de seguridad o un cambio de hardware, siempre habrá algo que investigar y aprender. Eso es lo que hace que el proceso sea tan interesante y gratificante, pero también exigente.</p>
 <p><img src="assets/hp250g5-diagrama.webp" alt=""></p>
-<p>Aquest diagrama destaca tres fluxos d'informació crítics dintre de la meva xarxa:</p>
+<p>Este diagrama destaca tres flujos de información críticos dentro de mi red:</p>
 <ol>
-<li><strong>El flux DHCP (línies de punt):</strong><ul>
-<li>Quan engego el meu <strong>ordinador personal</strong>, aquest no sap quina adreça IP té ni a qui ha de demanar les pàgines web.</li>
-<li>Envia una consulta a la xarxa. El servei <strong>DHCP</strong> del servidor recepciona aquesta consulta i respon: «La vostra IP és 192.168.X.X i el vostre servidor DNS és AdGuard».</li>
+<li><strong>El flujo DHCP (líneas de puntos):</strong><ul>
+<li>Cuando enciendo mi <strong>ordenador personal</strong>, este no sabe qué dirección IP tiene ni a quién debe pedir las páginas web.</li>
+<li>Envía una consulta a la red. El servicio <strong>DHCP</strong> del servidor recibe esa consulta y responde: «Tu IP es 192.168.X.X y tu servidor DNS es AdGuard».</li>
 </ul>
 </li>
-<li><strong>El flux DNS/AdGuard (línies sòlides fines):</strong><ul>
-<li>Quan accedeix-ho a un lloc web des del PC (o una aplicació intenta carregar publicitat), el PC pregunta al contenidor <code>adguard</code>: «Quina és l'adreça IP d'aquest domini?».<ul>
-<li>Si és publicitat, AdGuard la bloqueja.</li>
-<li>Si és un lloc web legítim, AdGuard consulta Internet a través de l'encaminador i retorna la resposta al PC.</li>
+<li><strong>El flujo DNS/AdGuard (líneas sólidas finas):</strong><ul>
+<li>Cuando accedo a un sitio web desde el PC (o una aplicación intenta cargar publicidad), el PC pregunta al contenedor <code>adguard</code>: «¿Cuál es la dirección IP de este dominio?».<ul>
+<li>Si es publicidad, AdGuard la bloquea.</li>
+<li>Si es un sitio web legítimo, AdGuard consulta Internet a través del enrutador y devuelve la respuesta al PC.</li>
 </ul>
 </li>
 </ul>
 </li>
-<li><strong>Flux d'accés a les aplicacions (línies dobles i gruixudes):</strong><ul>
-<li>El PC es connecta directament als ports exposats per aquests contenidors dins del bloc &quot;Aplicacions&quot;.</li>
+<li><strong>Flujo de acceso a las aplicaciones (líneas dobles y gruesas):</strong><ul>
+<li>El PC se conecta directamente a los puertos expuestos por esos contenedores dentro del bloque &quot;Aplicaciones&quot;.</li>
 </ul>
 </li>
 </ol>
-<p><a id="7-contenidors-docker"></a></p>
-<h2 id="7-contenidors-docker-">7. Contenidors Docker <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h2>
-<p><a id="adguard-home-3000"></a></p>
-<h3 id="adguard-home--3000-">Adguard Home ~ :3000 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Servidor DNS que bloqueja anuncis i rastrejadors a tota la xarxa local. La seva configuració és més complexa perquè el meu rúter no accepta canviar els DNS (maleïda Vodafone) i estic obligat a utilitzar el servidor com a servei DHCP pel meu rúter.</p>
-<p>Primer crearem el nostre servei d'Adguard amb Docker-Compose mitjançant:</p>
+<h2 id="7-contenedores-docker">7. Contenedores Docker</h2>
+<h3 id="adguard-home--3000">Adguard Home ~ :3000</h3>
+<p>Servidor DNS que bloquea anuncios y rastreadores en toda la red local. Su configuración es más compleja porque mi router no acepta cambiar los DNS (maldito Vodafone) y estoy obligado a utilizar el servidor como servicio DHCP para mi router.</p>
+<p>Primero crearemos nuestro servicio de Adguard con Docker-Compose mediante:</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">adguardhome</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">adguard</span><span class="hl-default">/</span><span class="hl-identifier">adguardhome</span>
     <span class="hl-identifier">container_name</span><span class="hl-default">:</span> <span class="hl-identifier">adguardhome</span>
     <span class="hl-identifier">restart</span><span class="hl-default">:</span> <span class="hl-identifier">unless</span><span class="hl-default">-stopped</span>
     
-    <i class="hl-comment"># Asignem la nostra xarxa creada anteriorment.</i>
+    <i class="hl-comment"># Asignamos nuestra red creada anteriormente.</i>
     <span class="hl-identifier">networks</span><span class="hl-default">:</span>
       <span class="hl-identifier">adguard_net</span><span class="hl-default">:</span>
-        <span class="hl-identifier">ipv4_address</span><span class="hl-default">:</span> <i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.200</i>  <i class="hl-comment"># &lt;--- LA IP QUE VOLS PER ADGUARD</i>
+        <span class="hl-identifier">ipv4_address</span><span class="hl-default">:</span> <i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.200</i>  <i class="hl-comment"># &lt;--- LA IP QUE QUIERES PARA ADGUARD</i>
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">work</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">opt</span><span class="hl-default">/</span><span class="hl-identifier">adguardhome</span><span class="hl-default">/</span><span class="hl-identifier">work</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">conf</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">opt</span><span class="hl-default">/</span><span class="hl-identifier">adguardhome</span><span class="hl-default">/</span><span class="hl-identifier">conf</span>
@@ -268,38 +276,37 @@ Personalment utilitzo <strong>Clonezilla</strong> i las faig mensualment.</p>
   <span class="hl-identifier">adguard_net</span><span class="hl-default">:</span>
     <span class="hl-identifier">driver</span><span class="hl-default">:</span> <span class="hl-identifier">macvlan</span>
     <span class="hl-identifier">driver_opts</span><span class="hl-default">:</span>
-      <span class="hl-identifier">parent</span><span class="hl-default">:</span> <span class="hl-identifier">enp7s0</span>  <i class="hl-comment"># &lt;--- CANVIEM AIXÒ PEL NOSTRE NOM DEL CABLE DE XARXA (ex. enp3s0)</i>
+      <span class="hl-identifier">parent</span><span class="hl-default">:</span> <span class="hl-identifier">enp7s0</span>  <i class="hl-comment"># &lt;--- CAMBIAMOS ESTO POR EL NOMBRE DE NUESTRO CABLE DE RED (ej. enp3s0)</i>
     <span class="hl-identifier">ipam</span><span class="hl-default">:</span>
       <span class="hl-identifier">config</span><span class="hl-default">:</span>
-        <span class="hl-default">-</span> <span class="hl-identifier">subnet</span><span class="hl-default">:</span> <i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.0</i><span class="hl-default">/</span><i class="hl-number">24</i>    <i class="hl-comment"># &lt;--- EL NOSTRE RANG DE XARXA</i>
-          <span class="hl-identifier">gateway</span><span class="hl-default">:</span> <i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.1</i>      <i class="hl-comment"># &lt;--- LA IP DEL NOSTRE RÚTER</i>
+        <span class="hl-default">-</span> <span class="hl-identifier">subnet</span><span class="hl-default">:</span> <i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.0</i><span class="hl-default">/</span><i class="hl-number">24</i>    <i class="hl-comment"># &lt;--- NUESTRO RANGO DE RED</i>
+          <span class="hl-identifier">gateway</span><span class="hl-default">:</span> <i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.1</i>      <i class="hl-comment"># &lt;--- LA IP DE NUESTRO ROUTER</i>
 </code></pre>
-<p>Seguidament, entrem al nostre panell d'Adguard amb la IP que li hem assignat i accedim a <strong>Configuració &gt; Configuració de DHCP</strong> i aquí omplim les dades de la següent manera:</p>
+<p>A continuación, entramos en nuestro panel de Adguard con la IP que le hemos asignado y accedemos a <strong>Configuración &gt; Configuración de DHCP</strong> y aquí rellenamos los datos de la siguiente manera:</p>
 <ol>
-<li><strong>Interfície de passarel·la:</strong> <code>192.168.0.1</code> (Aquesta és l'adreça IP del vostre rúter).</li>
-<li><strong>Màscara de subxarxa:</strong> <code>255.255.255.0</code></li>
-<li><strong>Rang d'adreces IP:</strong> El nostre servidor es troba en el rang <code>.200</code>. Per evitar conflictes, establirem un rang que NO arribi al 200.</li>
+<li><strong>Interfaz de puerta de enlace:</strong> <code>192.168.0.1</code> (Esta es la dirección IP de vuestro router).</li>
+<li><strong>Máscara de subred:</strong> <code>255.255.255.0</code></li>
+<li><strong>Rango de direcciones IP:</strong> Nuestro servidor se encuentra en el rango <code>.200</code>. Para evitar conflictos, estableceremos un rango que NO llegue al 200.</li>
 </ol>
 <ul>
-<li>Des de: <code>192.168.0.50</code></li>
-<li>Fins a: <code>192.168.0.190</code></li>
+<li>Desde: <code>192.168.0.50</code></li>
+<li>Hasta: <code>192.168.0.190</code></li>
 </ul>
 <ol start="4">
-<li><strong>Durada del lloguer:</strong> Deixeu-ho com està (normalment 86400).</li>
-<li><strong>MOLT IMPORTANT!</strong> No fem clic a &quot;Activa el servidor DHCP&quot; encara. Fem clic al botó que normalment apareix a sota per a <strong>&quot;Comprovar conflictes&quot;</strong>. Sortirà en vermell: <em>&quot;S'ha detectat un altre servidor DHCP a la xarxa&quot;</em>. Això és bo! Vol dir que l'AdGuard veu el rúter.</li>
+<li><strong>Duración del arrendamiento:</strong> Dejadlo como está (normalmente 86400).</li>
+<li><strong>¡MUY IMPORTANTE!</strong> No hagamos clic en &quot;Activar el servidor DHCP&quot; todavía. Hagamos clic en el botón que normalmente aparece debajo para <strong>&quot;Comprobar conflictos&quot;</strong>. Aparecerá en rojo: <em>&quot;Se ha detectado otro servidor DHCP en la red&quot;</em>. ¡Eso es bueno! Significa que AdGuard ve el router.</li>
 </ol>
-<p>Ara n'anirem a la IP del nostre rúter i accedim amb l'usuari i contrasenya per canviar posteriorment, si fos necessari, al mode expert per poder modificar l'apartat <strong>Servidor DHCP</strong> el qual desconnectarem per anar ràpidament a Adguard i <em>Habilitar servidor DHCP</em>.</p>
-<p><a id="configuració-dadguard-home"></a></p>
-<h4 id="configuraci-dadguard-home-">Configuració d'Adguard Home <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h4>
-<p>Aquesta és la meva configuració personal. Totes aquelles parts que no mencioni s'han de deixar tal com estan.</p>
+<p>Ahora iremos a la IP de nuestro router y accedemos con el usuario y contraseña para cambiar posteriormente, si fuera necesario, al modo experto para poder modificar el apartado <strong>Servidor DHCP</strong>, el cual desconectaremos para ir rápidamente a Adguard y <em>Habilitar servidor DHCP</em>.</p>
+<h4 id="configuracin-de-adguard-home">Configuración de Adguard Home</h4>
+<p>Esta es mi configuración personal. Todas aquellas partes que no mencione se deben dejar tal como están.</p>
 <ul>
-<li><strong>Configuració General</strong>:<ul>
-<li>Actualitzacions dels filtres: <em>24 hores</em>.</li>
-<li>Retenció d'estadístiques: <em>30 dies</em>.</li>
+<li><strong>Configuración General</strong>:<ul>
+<li>Actualizaciones de los filtros: <em>24 horas</em>.</li>
+<li>Retención de estadísticas: <em>30 días</em>.</li>
 </ul>
 </li>
-<li><strong>Configuració DNS</strong>:<ul>
-<li>Upstream DNS servers: <em>Parallel requests</em>.<pre><code>h3://dns.cloudflare.com/dns-query
+<li><strong>Configuración DNS</strong>:<ul>
+<li>Servidores DNS upstream: <em>Peticiones en paralelo</em>.<pre><code>h3://dns.cloudflare.com/dns-query
 h3://1.1.1.1/dns-query
 h3://1.0.0.1/dns-query
 h3://[2606:4700:4700::1111]/dns-query
@@ -310,7 +317,7 @@ h3://94.140.14.141/dns-query
 h3://dns.nextdns.io/
 </code></pre>
 </li>
-<li>Bootstrap DNS servers:<pre><code>1.1.1.1
+<li>Servidores DNS bootstrap:<pre><code>1.1.1.1
 1.0.0.1
 2606:4700:4700::1111
 2606:4700:4700::1001
@@ -320,26 +327,25 @@ h3://dns.nextdns.io/
 2a10:50c0::2:ff
 </code></pre>
 </li>
-<li>Upstream timeout: <em>1000</em>.</li>
-<li>Rate limit: <em>1000</em>.</li>
-<li>EDNS: <em>deshabilitat</em>.</li>
-<li>DNSSEC: <em>habilitat</em>.</li>
-<li>Cache: <em>habilitat i optimístic</em>.</li>
+<li>Tiempo de espera de upstream: <em>1000</em>.</li>
+<li>Límite de velocidad: <em>1000</em>.</li>
+<li>EDNS: <em>deshabilitado</em>.</li>
+<li>DNSSEC: <em>habilitado</em>.</li>
+<li>Caché: <em>habilitada y optimista</em>.</li>
 </ul>
 </li>
-<li><strong>Configuració de filtres</strong>: Aquests són els filtres que jo utilitzo:<ul>
+<li><strong>Configuración de filtros</strong>: Estos son los filtros que yo utilizo:<ul>
 <li>Hagezi Pro.</li>
 <li>OISD.</li>
 <li>Phising Army.</li>
 <li>Hagezi Threat Intelligence Feeds.</li>
-<li>Dandelion Sprout's Anti-Malware List.</li>
+<li>Dandelion Sprout&#x27;s Anti-Malware List.</li>
 </ul>
 </li>
 </ul>
-<p>Aquestes llistes t'han de proporcionar una bona protecció general contra anuncis, seguidors i programari maliciós. Tanmateix, no es poden bloquejar tots els anuncis a nivell DNS. Necessitaràs una extensió o complement per gestionar els anuncis que AdGuard Home no bloqueja, com per exemple uBlock Origin a Firefox.</p>
-<p><a id="freshrss-8080"></a></p>
-<h3 id="freshrss--8080-">FreshRSS ~ :8080 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Agregador de notícies i feeds RSS lleuger i ràpid per llegir blogs i premsa. Aquest a la seva vegada està configurat amb l'aplicació <strong>ReadYou</strong> a Android mitjançant l'API de FreshRSS i amb l'ajuda de <strong>TailScale</strong>.</p>
+<p>Estas listas deben proporcionarte una buena protección general contra anuncios, rastreadores y software malicioso. Sin embargo, no se pueden bloquear todos los anuncios a nivel de DNS. Necesitarás una extensión o complemento para gestionar los anuncios que AdGuard Home no bloquea, como por ejemplo uBlock Origin en Firefox.</p>
+<h3 id="freshrss--8080">FreshRSS ~ :8080</h3>
+<p>Agregador de noticias y feeds RSS ligero y rápido para leer blogs y prensa. Este a su vez está configurado con la aplicación <strong>ReadYou</strong> en Android mediante la API de FreshRSS y con la ayuda de <strong>TailScale</strong>.</p>
 <pre><code class="language-bash"><span class="hl-identifier">volumes</span><span class="hl-default">:</span>
   <span class="hl-identifier">data</span><span class="hl-default">:</span>
   <span class="hl-identifier">extensions</span><span class="hl-default">:</span>
@@ -347,9 +353,9 @@ h3://dns.nextdns.io/
 <span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">freshrss</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">freshrss</span><span class="hl-default">/</span><span class="hl-identifier">freshrss</span><span class="hl-default">:</span><i class="hl-number">1.28</i><i class="hl-number">.0</i>
-    <i class="hl-comment"># # Optional build section if you want to build the image locally:</i>
+    <i class="hl-comment"># # Secci</i><i class="hl-comment">ó</i><i class="hl-comment">n de compilaci</i><i class="hl-comment">ó</i><i class="hl-comment">n opcional si quieres construir la imagen localmente:</i>
     <i class="hl-comment"># build:</i>
-    <i class="hl-comment">#   # Pick #latest (slow releases) or #edge (rolling release) or a specific release like #1.27.1</i>
+    <i class="hl-comment">#   # Elige #latest (lanzamientos lentos) o #edge (lanzamiento continuo) o una versi</i><i class="hl-comment">ó</i><i class="hl-comment">n espec</i><i class="hl-comment">í</i><i class="hl-comment">fica como #1.27.1</i>
     <i class="hl-comment">#   context: https://github.com/FreshRSS/FreshRSS.git#latest</i>
     <i class="hl-comment">#   dockerfile: Docker/Dockerfile-Alpine</i>
     <span class="hl-identifier">container_name</span><span class="hl-default">:</span> <span class="hl-identifier">freshrss</span>
@@ -362,13 +368,13 @@ h3://dns.nextdns.io/
       <span class="hl-default">-</span> <span class="hl-identifier">data</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">var</span><span class="hl-default">/</span><span class="hl-identifier">www</span><span class="hl-default">/</span><span class="hl-identifier">FreshRSS</span><span class="hl-default">/</span><span class="hl-identifier">data</span>
       <span class="hl-default">-</span> <span class="hl-identifier">extensions</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">var</span><span class="hl-default">/</span><span class="hl-identifier">www</span><span class="hl-default">/</span><span class="hl-identifier">FreshRSS</span><span class="hl-default">/</span><span class="hl-identifier">extensions</span>
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
-      <i class="hl-comment"># If you want to open a port 8080 on the local machine:</i>
+      <i class="hl-comment"># Si quieres abrir el puerto 8080 en la m</i><i class="hl-comment">á</i><i class="hl-comment">quina local:</i>
       <span class="hl-default">-</span> <i class="hl-string">&quot;8080:80&quot;</i>
     <span class="hl-identifier">environment</span><span class="hl-default">:</span>
       <span class="hl-identifier">TZ</span><span class="hl-default">:</span> <span class="hl-identifier">Europe</span><span class="hl-default">/</span><span class="hl-identifier">Madrid</span>
       <span class="hl-identifier">CRON_MIN</span><span class="hl-default">:</span> <i class="hl-string">&apos;3,33&apos;</i>
       <span class="hl-identifier">TRUSTED_PROXY</span><span class="hl-default">:</span> <i class="hl-number">0</i>
-    <i class="hl-comment"># # Optional healthcheck section:</i>
+    <i class="hl-comment"># # Secci</i><i class="hl-comment">ó</i><i class="hl-comment">n opcional de healthcheck:</i>
     <i class="hl-comment"># healthcheck:</i>
     <i class="hl-comment">#   test: [&quot;CMD&quot;, &quot;cli/health.php&quot;]</i>
     <i class="hl-comment">#   timeout: 10s</i>
@@ -377,37 +383,34 @@ h3://dns.nextdns.io/
     <i class="hl-comment">#   interval: 75s</i>
     <i class="hl-comment">#   retries: 3</i>
 </code></pre>
-<p><a id="bentopdf-8081"></a></p>
-<h3 id="bentopdf--8081-">BentoPDF ~ :8081 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>És un conjunt d'eines per a PDF que permet manipular, editar, fusionar i processar fitxers PDF directament al navegador.</p>
+<h3 id="bentopdf--8081">BentoPDF ~ :8081</h3>
+<p>Es un conjunto de herramientas para PDF que permite manipular, editar, fusionar y procesar archivos PDF directamente en el navegador.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">bentopdf</span><span class="hl-default">:</span>
-    <i class="hl-comment"># simple mode - bentopdf/bentopdf-simple:latest</i>
-    <i class="hl-comment"># default mode - bentopdf/bentopdf:latest</i>
+    <i class="hl-comment"># modo simple - bentopdf/bentopdf-simple:latest</i>
+    <i class="hl-comment"># modo predeterminado - bentopdf/bentopdf:latest</i>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">bentopdf</span><span class="hl-default">/</span><span class="hl-identifier">bentopdf</span><span class="hl-default">-simple</span><span class="hl-default">:</span><span class="hl-identifier">latest</span>
     <span class="hl-identifier">container_name</span><span class="hl-default">:</span> <span class="hl-identifier">bentopdf</span>
     <span class="hl-identifier">restart</span><span class="hl-default">:</span> <span class="hl-identifier">unless</span><span class="hl-default">-stopped</span>
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <i class="hl-string">&apos;8081:8080&apos;</i>
-    <i class="hl-comment"># For IPv4-only environments</i>
+    <i class="hl-comment"># Para entornos solo IPv4</i>
     <i class="hl-comment">#environment:</i>
     <i class="hl-comment">#  - DISABLE_IPV6=true</i>
 </code></pre>
-<p><a id="trip-8082"></a></p>
-<h3 id="trip--8082-">Trip ~ :8082 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>És un rastrejador de mapes i planificador de viatges minimalista per visualitzar els teus punts d'interès i organitzar els detalls de la teva propera aventura.</p>
+<h3 id="trip--8082">Trip ~ :8082</h3>
+<p>Es un rastreador de mapas y planificador de viajes minimalista para visualizar tus puntos de interés y organizar los detalles de tu próxima aventura.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">app</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">ghcr</span><span class="hl-default">.</span><span class="hl-identifier">io</span><span class="hl-default">/</span><span class="hl-identifier">itskovacs</span><span class="hl-default">/</span><span class="hl-identifier">trip</span><span class="hl-default">:</span><i class="hl-number">1.34</i><i class="hl-number">.1</i>
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
-      <span class="hl-default">-</span> <i class="hl-number">8082</i><span class="hl-default">:</span><i class="hl-number">8000</i> <i class="hl-comment">#127.0.0.1: locally exposed, on port 8080 by default</i>
+      <span class="hl-default">-</span> <i class="hl-number">8082</i><span class="hl-default">:</span><i class="hl-number">8000</i> <i class="hl-comment">#127.0.0.1: expuesto localmente, en el puerto 8080 por defecto</i>
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
-      <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">storage</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">storage</span> <i class="hl-comment">#If you were previously using a named volume, follow https://github.com/itskovacs/trip/releases/tag/1.5.0 to migrate your data.</i>
+      <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">storage</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">storage</span> <i class="hl-comment">#Si antes usabas un volumen con nombre, sigue https://github.com/itskovacs/trip/releases/tag/1.5.0 para migrar tus datos.</i>
     <b class="hl-function">command</b><span class="hl-default">:</span> <span class="hl-operator">[</span><i class="hl-string">&quot;fastapi&quot;</i><span class="hl-default">,</span> <i class="hl-string">&quot;run&quot;</i><span class="hl-default">,</span> <i class="hl-string">&quot;/app/trip/main.py&quot;</i><span class="hl-default">,</span> <i class="hl-string">&quot;--host&quot;</i><span class="hl-default">,</span> <i class="hl-string">&quot;0.0.0.0&quot;</i><span class="hl-operator">]</span>
 </code></pre>
-<p><a id="tasktrove-8083"></a></p>
-<h3 id="tasktrove--8083-">TaskTrove ~ :8083 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Gestor de tasques. No hi ha més que explicar, simplement el millor que he provat.</p>
+<h3 id="tasktrove--8083">TaskTrove ~ :8083</h3>
+<p>Gestor de tareas. No hay más que explicar, simplemente el mejor que he probado.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">tasktrove</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">ghcr</span><span class="hl-default">.</span><span class="hl-identifier">io</span><span class="hl-default">/</span><span class="hl-identifier">dohsimpson</span><span class="hl-default">/</span><span class="hl-identifier">tasktrove</span><span class="hl-default">:</span><span class="hl-identifier">v0</span><i class="hl-number">.12</i><i class="hl-number">.4</i>
@@ -417,13 +420,12 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">data</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">data</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">backups</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">backups</span>
-    <i class="hl-comment"># environment:</i>
+    <i class="hl-comment"># entorno:</i>
     <i class="hl-comment">#   - AUTH_SECRET=CHANGE_ME</i>
     <span class="hl-identifier">restart</span><span class="hl-default">:</span> <span class="hl-identifier">unless</span><span class="hl-default">-stopped</span>
 </code></pre>
-<p><a id="eigenfocus-8084"></a></p>
-<h3 id="eigenfocus--8084-">Eigenfocus ~ :8084 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>És una eina de gestió que destaca per les seves múltiples vistes de projecte (tauler, llista i quadrícula) i integra un cronòmetre que permet gestionar les hores i generar informes. Especial atenció al cronòmetre per projecte doncs l'utilitzo per calcular el temps destinat a diverses tasques.</p>
+<h3 id="eigenfocus--8084">Eigenfocus ~ :8084</h3>
+<p>Es una herramienta de gestión que destaca por sus múltiples vistas de proyecto (tablero, lista y cuadrícula) e integra un cronómetro que permite gestionar las horas y generar informes. Especial atención al cronómetro por proyecto, pues lo utilizo para calcular el tiempo destinado a diversas tareas.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">web</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">eigenfocus</span><span class="hl-default">/</span><span class="hl-identifier">eigenfocus</span><span class="hl-default">:</span><i class="hl-number">1.4</i><i class="hl-number">.1</i><span class="hl-default">-free</span>
@@ -435,9 +437,8 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <i class="hl-number">8084</i><span class="hl-default">:</span><i class="hl-number">3000</i>
 </code></pre>
-<p><a id="metube-8085"></a></p>
-<h3 id="metube--8085-">MeTube ~ :8085 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Interfície web per a <em>youtube-dl/yt-dlp</em>; permet descarregar vídeos de YouTube i altres plataformes fàcilment.</p>
+<h3 id="metube--8085">MeTube ~ :8085</h3>
+<p>Interfaz web para <em>youtube-dl/yt-dlp</em>; permite descargar vídeos de YouTube y otras plataformas fácilmente.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">metube</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">ghcr</span><span class="hl-default">.</span><span class="hl-identifier">io</span><span class="hl-default">/</span><span class="hl-identifier">alexta69</span><span class="hl-default">/</span><span class="hl-identifier">metube</span>
@@ -448,9 +449,8 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">downloads</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">downloads</span>
 </code></pre>
-<p><a id="languagetool-8086"></a></p>
-<h3 id="languagetool--8086-">LanguageTool ~ :8086 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>És un corrector de gramàtica, estil i ortografia de codi obert i gratuït que utilitzo principalment amb l'extensió LTeX+ a VSCodium perquè es connecti a l'API de LanguageTool i corregeix-hi les faltes.</p>
+<h3 id="languagetool--8086">LanguageTool ~ :8086</h3>
+<p>Es un corrector gramatical, de estilo y ortográfico de código abierto y gratuito que utilizo principalmente con la extensión LTeX+ en VSCodium para que se conecte a la API de LanguageTool y corrija las faltas.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">languagetool</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">erikvl87</span><span class="hl-default">/</span><span class="hl-identifier">languagetool</span>
@@ -458,9 +458,8 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <i class="hl-number">8086</i><span class="hl-default">:</span><i class="hl-number">8010</i>
 </code></pre>
-<p><a id="yamtrack-8087"></a></p>
-<h3 id="yamtrack--8087-">YamTrack ~ :8087 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>És un seguidor de mitjans per a pel·lícules, sèries de televisió, anime, manga, videojocs, llibres, còmics i jocs de taula. Per mi substitueix <em>Trak.tv</em> i <em>GoodReads</em>.</p>
+<h3 id="yamtrack--8087">YamTrack ~ :8087</h3>
+<p>Es un seguidor de medios para películas, series de televisión, anime, manga, videojuegos, libros, cómics y juegos de mesa. Para mí sustituye a <em>Trak.tv</em> y <em>GoodReads</em>.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">yamtrack</span><span class="hl-default">:</span>
     <span class="hl-identifier">container_name</span><span class="hl-default">:</span> <span class="hl-identifier">yamtrack</span>
@@ -492,18 +491,17 @@ h3://dns.nextdns.io/
 <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
   <span class="hl-identifier">redis_data</span><span class="hl-default">:</span>
 </code></pre>
-<p><a id="lubelogger-8088"></a></p>
-<h3 id="lubelogger--8088-">LubeLogger ~ :8088 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Registre digital per al manteniment, reparacions i consum de combustible dels teus vehicles.</p>
+<h3 id="lubelogger--8088">LubeLogger ~ :8088</h3>
+<p>Registro digital para el mantenimiento, las reparaciones y el consumo de combustible de tus vehículos.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">app</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">ghcr</span><span class="hl-default">.</span><span class="hl-identifier">io</span><span class="hl-default">/</span><span class="hl-identifier">hargata</span><span class="hl-default">/</span><span class="hl-identifier">lubelogger</span><span class="hl-default">:</span><span class="hl-identifier">latest</span>
     <span class="hl-identifier">restart</span><span class="hl-default">:</span> <span class="hl-identifier">unless</span><span class="hl-default">-stopped</span>
-    <i class="hl-comment"># volumes used to keep data persistent</i>
+    <i class="hl-comment"># vol</i><i class="hl-comment">ú</i><i class="hl-comment">menes usados para mantener los datos persistentes</i>
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-identifier">data</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">App</span><span class="hl-default">/</span><span class="hl-identifier">data</span>
       <span class="hl-default">-</span> <span class="hl-identifier">keys</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">root</span><span class="hl-default">/</span><span class="hl-default">.</span><span class="hl-identifier">aspnet</span><span class="hl-default">/</span><span class="hl-identifier">DataProtection</span><span class="hl-default">-Keys</span>
-    <i class="hl-comment"># expose port and/or use serving via traefik</i>
+    <i class="hl-comment"># exponer el puerto y/o usar el servicio mediante traefik</i>
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <i class="hl-number">8088</i><span class="hl-default">:</span><i class="hl-number">8080</i>
 
@@ -511,10 +509,9 @@ h3://dns.nextdns.io/
   <span class="hl-identifier">data</span><span class="hl-default">:</span>
   <span class="hl-identifier">keys</span><span class="hl-default">:</span>
 </code></pre>
-<p><a id="mazanoke-8089"></a></p>
-<h3 id="mazanoke--8089-">Mazanoke ~ :8089 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>És un optimitzador d'imatges senzill que funciona al vostre navegador, treballa sense connexió i manté les vostres imatges privades sense sortir mai del vostre dispositiu.</p>
-<p>Serveix com a alternativa a les eines en línia «gratuïtes» qüestionables i l'utilitzo per disminuir el tamany de les fotos del blog.</p>
+<h3 id="mazanoke--8089">Mazanoke ~ :8089</h3>
+<p>Es un optimizador de imágenes sencillo que funciona en vuestro navegador, trabaja sin conexión y mantiene vuestras imágenes privadas sin salir nunca de vuestro dispositivo.</p>
+<p>Sirve como alternativa a las herramientas en línea «gratuitas» cuestionables y lo utilizo para disminuir el tamaño de las fotos del blog.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">mazanoke</span><span class="hl-default">:</span>
     <span class="hl-identifier">container_name</span><span class="hl-default">:</span> <span class="hl-identifier">mazanoke</span>
@@ -522,9 +519,8 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <i class="hl-string">&quot;8089:80&quot;</i>
 </code></pre>
-<p><a id="scrutiny-8090"></a></p>
-<h3 id="scrutiny--8090-">Scrutiny ~ :8090 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Monitorització de la salut dels discs durs (dades S.M.A.R.T) a través d'una interfície web.</p>
+<h3 id="scrutiny--8090">Scrutiny ~ :8090</h3>
+<p>Monitorización de la salud de los discos duros (datos S.M.A.R.T) a través de una interfaz web.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">scrutiny</span><span class="hl-default">:</span>
     <span class="hl-identifier">restart</span><span class="hl-default">:</span> <span class="hl-identifier">unless</span><span class="hl-default">-stopped</span>
@@ -533,8 +529,8 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">cap_add</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-identifier">SYS_RAWIO</span>
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
-      <span class="hl-default">-</span> <i class="hl-string">&quot;8090:8080&quot;</i> <i class="hl-comment"># webapp</i>
-      <span class="hl-default">-</span> <i class="hl-string">&quot;8091:8086&quot;</i> <i class="hl-comment"># influxDB admin</i>
+      <span class="hl-default">-</span> <i class="hl-string">&quot;8090:8080&quot;</i> <i class="hl-comment"># aplicaci</i><i class="hl-comment">ó</i><i class="hl-comment">n web</i>
+      <span class="hl-default">-</span> <i class="hl-string">&quot;8091:8086&quot;</i> <i class="hl-comment"># administraci</i><i class="hl-comment">ó</i><i class="hl-comment">n de influxDB</i>
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-default">/</span><span class="hl-identifier">run</span><span class="hl-default">/</span><span class="hl-identifier">udev</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">run</span><span class="hl-default">/</span><span class="hl-identifier">udev</span><span class="hl-default">:</span><span class="hl-identifier">ro</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">config</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">opt</span><span class="hl-default">/</span><span class="hl-identifier">scrutiny</span><span class="hl-default">/</span><span class="hl-identifier">config</span>
@@ -542,37 +538,36 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">devices</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <i class="hl-string">&quot;/dev/sda&quot;</i>
 </code></pre>
-<p><a id="filewizard-8092"></a></p>
-<h3 id="filewizard--8092-">Filewizard ~ :8092 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Una utilitat per a la conversió de fitxers, el reconeixement òptic de caràcters (OCR) i la transcripció d'àudio. Engloba convertidors comuns (FFmpeg, LibreOffice, Pandoc, ImageMagick, etc.).</p>
+<h3 id="filewizard--8092">Filewizard ~ :8092</h3>
+<p>Una utilidad para la conversión de archivos, el reconocimiento óptico de caracteres (OCR) y la transcripción de audio. Engloba conversores comunes (FFmpeg, LibreOffice, Pandoc, ImageMagick, etc.).</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">web</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">loredcast</span><span class="hl-default">/</span><span class="hl-identifier">filewizard</span><span class="hl-default">:</span><i class="hl-number">0.4</i><span class="hl-default">-latest</span>
     <span class="hl-identifier">build</span><span class="hl-default">:</span>
       <span class="hl-identifier">context</span><span class="hl-default">:</span> <span class="hl-operator">.</span>
-      <span class="hl-identifier">target</span><span class="hl-default">:</span> <span class="hl-identifier">full</span><span class="hl-default">-final</span> <i class="hl-comment"># Change to &apos;full-final&apos; or &apos;small-final&apos; as needed</i>
+      <span class="hl-identifier">target</span><span class="hl-default">:</span> <span class="hl-identifier">full</span><span class="hl-default">-final</span> <i class="hl-comment"># Cambia a &apos;full-final&apos; o &apos;small-final&apos; seg</i><i class="hl-comment">ú</i><i class="hl-comment">n sea necesario</i>
     <i class="hl-comment">#env_file:</i>
     <i class="hl-comment"># - .env</i>
     <span class="hl-identifier">environment</span><span class="hl-default">:</span>
-      <span class="hl-default">-</span> <span class="hl-identifier">LOCAL_ONLY</span><span class="hl-default">=</span><span class="hl-identifier">True</span> <i class="hl-comment"># set to False to enable OIDC auth (requires configuration in settings.yml)</i>
-      <span class="hl-default">-</span> <span class="hl-identifier">SECRET_KEY</span><span class="hl-default">=</span> <i class="hl-comment"># if using auth</i>
-      <span class="hl-default">-</span> <span class="hl-identifier">UPLOADS_DIR</span><span class="hl-default">=</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">uploads</span> <i class="hl-comment"># directory structure INSIDE the container, not on host</i>
+      <span class="hl-default">-</span> <span class="hl-identifier">LOCAL_ONLY</span><span class="hl-default">=</span><span class="hl-identifier">True</span> <i class="hl-comment"># establece en False para habilitar la autenticaci</i><i class="hl-comment">ó</i><i class="hl-comment">n OIDC (requiere configuraci</i><i class="hl-comment">ó</i><i class="hl-comment">n en settings.yml)</i>
+      <span class="hl-default">-</span> <span class="hl-identifier">SECRET_KEY</span><span class="hl-default">=</span> <i class="hl-comment"># si utilizas autenticaci</i><i class="hl-comment">ó</i><i class="hl-comment">n</i>
+      <span class="hl-default">-</span> <span class="hl-identifier">UPLOADS_DIR</span><span class="hl-default">=</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">uploads</span> <i class="hl-comment"># estructura de directorios DENTRO del contenedor, no en el host</i>
       <span class="hl-default">-</span> <span class="hl-identifier">PROCESSED_DIR</span><span class="hl-default">=</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">processed</span>
       <span class="hl-default">-</span> <span class="hl-identifier">OMP_NUM_THREADS</span><span class="hl-default">=</span><i class="hl-number">1</i>
       <span class="hl-default">-</span> <span class="hl-identifier">DOWNLOAD_KOKORO_ON_STARTUP</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
-      <span class="hl-default">-</span> <span class="hl-identifier">TRANSCRIPTION_DEVICE</span><span class="hl-default">=</span><span class="hl-identifier">cpu</span>  <i class="hl-comment"># change to &apos;cuda&apos; if GPU available</i>
-      <span class="hl-default">-</span> <span class="hl-identifier">TRANSCRIPTION_COMPUTE_TYPE</span><span class="hl-default">=</span><span class="hl-identifier">int8</span> <i class="hl-comment"># change to &apos;float16&apos; or &apos;int8_float16&apos; if GPU available</i>
-      <i class="hl-comment">#- TRANSCRIPTION_DEVICE_INDEX=0 # change if multiple GPUs available</i>
+      <span class="hl-default">-</span> <span class="hl-identifier">TRANSCRIPTION_DEVICE</span><span class="hl-default">=</span><span class="hl-identifier">cpu</span>  <i class="hl-comment"># cambia a &apos;cuda&apos; si hay GPU disponible</i>
+      <span class="hl-default">-</span> <span class="hl-identifier">TRANSCRIPTION_COMPUTE_TYPE</span><span class="hl-default">=</span><span class="hl-identifier">int8</span> <i class="hl-comment"># cambia a &apos;float16&apos; o &apos;int8_float16&apos; si hay GPU disponible</i>
+      <i class="hl-comment">#- TRANSCRIPTION_DEVICE_INDEX=0 # cambiar si hay varias GPU disponibles</i>
     <i class="hl-comment">#user: &quot;1000:1000&quot;</i>
     <span class="hl-identifier">ports</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <i class="hl-string">&quot;8092:8000&quot;</i>
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
-      <i class="hl-comment"># Mount local directories and files into the container for persistence</i>
-      <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">config</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">config</span> <i class="hl-comment"># you can copy settings.default.yml into here as settings.yml</i>
+      <i class="hl-comment"># Montar directorios y archivos locales en el contenedor para persistencia</i>
+      <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">config</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">config</span> <i class="hl-comment"># puedes copiar settings.default.yml aqu</i><i class="hl-comment">í</i><i class="hl-comment"> como settings.yml</i>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">uploads_data</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">uploads</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">processed_data</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">processed</span>
 
-    <i class="hl-comment"># For CUDA builds, enable GPU access (uncomment below)</i>
+    <i class="hl-comment"># Para compilaciones CUDA, habilita el acceso a la GPU (descomenta lo siguiente)</i>
     <i class="hl-comment">#deploy:</i>
     <i class="hl-comment">#  resources:</i>
     <i class="hl-comment">#    reservations:</i>
@@ -585,9 +580,8 @@ h3://dns.nextdns.io/
   <span class="hl-identifier">uploads_data</span><span class="hl-default">:</span> <span class="hl-operator">{</span><span class="hl-operator">}</span>
   <span class="hl-identifier">processed_data</span><span class="hl-default">:</span> <span class="hl-operator">{</span><span class="hl-operator">}</span>
 </code></pre>
-<p><a id="dashdot-8093"></a></p>
-<h3 id="dashdot--8093-">Dashdot ~ :8093 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>És un panell de control per al teu servidor domèstic i està pensat per oferir una visió ràpida de la càrrega actual del teu sistema (i per tenir un bon aspecte).</p>
+<h3 id="dashdot--8093">Dashdot ~ :8093</h3>
+<p>Es un panel de control para tu servidor doméstico y está pensado para ofrecer una visión rápida de la carga actual de tu sistema (y para tener un buen aspecto).</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">dash</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">mauricenino</span><span class="hl-default">/</span><span class="hl-identifier">dashdot</span><span class="hl-default">:</span><span class="hl-identifier">latest</span>
@@ -602,9 +596,8 @@ h3://dns.nextdns.io/
       <span class="hl-identifier">DASHDOT_ALWAYS_SHOW_PERCENTAGES</span><span class="hl-default">:</span> <i class="hl-string">&apos;true&apos;</i>
       <span class="hl-identifier">DASHDOT_ENABLE_CPU_TEMPS</span><span class="hl-default">:</span> <i class="hl-string">&apos;true&apos;</i>
 </code></pre>
-<p><a id="mafl-8094"></a></p>
-<h3 id="mafl--8094-">Mafl ~ :8094 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Panell central per poder-hi accedir directament a tots els contenidors Docker.</p>
+<h3 id="mafl--8094">Mafl ~ :8094</h3>
+<p>Panel central para poder acceder directamente a todos los contenedores Docker.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">mafl</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">hywax</span><span class="hl-default">/</span><span class="hl-identifier">mafl</span><span class="hl-default">:</span><span class="hl-identifier">latest</span>
@@ -614,11 +607,11 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-default">.</span><span class="hl-default">/</span><span class="hl-identifier">config</span><span class="hl-default">.</span><span class="hl-identifier">yml</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">data</span><span class="hl-default">/</span><span class="hl-identifier">config</span><span class="hl-default">.</span><span class="hl-identifier">yml</span>
 </code></pre>
-<p>I la seva configuració que utilitzo actualment:</p>
+<p>Y su configuración que utilizo actualmente:</p>
 <pre><code class="language-bash"><span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">HP</span> <i class="hl-number">250</i> <span class="hl-identifier">G5</span>
 <span class="hl-identifier">theme</span><span class="hl-default">:</span> <span class="hl-identifier">dark</span>
 <span class="hl-identifier">tags</span><span class="hl-default">:</span>
-  <span class="hl-default">-</span> <span class="hl-identifier">name</span><span class="hl-default">:</span> <span class="hl-identifier">diari</span>
+  <span class="hl-default">-</span> <span class="hl-identifier">name</span><span class="hl-default">:</span> <span class="hl-identifier">diario</span>
     <span class="hl-identifier">color</span><span class="hl-default">:</span> <span class="hl-identifier">blue</span>
 <span class="hl-identifier">layout</span><span class="hl-default">:</span>
   <span class="hl-identifier">grid</span><span class="hl-default">:</span>
@@ -630,12 +623,12 @@ h3://dns.nextdns.io/
 <span class="hl-identifier">behaviour</span><span class="hl-default">:</span>
   <span class="hl-identifier">target</span><span class="hl-default">:</span> <span class="hl-identifier">_blank</span>
 <span class="hl-identifier">services</span><span class="hl-default">:</span>
-  <span class="hl-identifier">Serveis</span><span class="hl-default">:</span>
+  <span class="hl-identifier">Servicios</span><span class="hl-default">:</span>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">FreshRSS</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Agregador</span> <span class="hl-identifier">de</span> <span class="hl-identifier">not</span><span class="hl-default">�</span><span class="hl-default">�</span><span class="hl-identifier">cies</span> <span class="hl-identifier">i</span> <span class="hl-identifier">feeds</span> <span class="hl-identifier">RSS</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Agregador</span> <span class="hl-identifier">de</span> <span class="hl-identifier">noticias</span> <span class="hl-identifier">y</span> <span class="hl-identifier">feeds</span> <span class="hl-identifier">RSS</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8080</i>
       <span class="hl-identifier">tags</span><span class="hl-default">:</span>
-        <span class="hl-default">-</span> <span class="hl-identifier">diari</span>
+        <span class="hl-default">-</span> <span class="hl-identifier">diario</span>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">raw</span><span class="hl-default">.</span><span class="hl-identifier">githubusercontent</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">FreshRSS</span><span class="hl-default">/</span><span class="hl-identifier">FreshRSS</span><span class="hl-default">/</span><span class="hl-identifier">d7848e9fd674c6113dae5d1e448abcc94452b646</span><span class="hl-default">/</span><span class="hl-identifier">p</span><span class="hl-default">/</span><span class="hl-identifier">themes</span><span class="hl-default">/</span><span class="hl-identifier">icons</span><span class="hl-default">/</span><span class="hl-identifier">favicon</span><span class="hl-default">.</span><span class="hl-identifier">svg</span>
         <span class="hl-identifier">wrap</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
@@ -643,7 +636,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Trip</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Planificador</span> <span class="hl-identifier">de</span> <span class="hl-identifier">viatges</span> <span class="hl-identifier">minimalista</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Planificador</span> <span class="hl-identifier">de</span> <span class="hl-identifier">viajes</span> <span class="hl-identifier">minimalista</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8082</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">itskovacs</span><span class="hl-default">/</span><span class="hl-identifier">trip</span><span class="hl-default">/</span><span class="hl-identifier">raw</span><span class="hl-default">/</span><span class="hl-identifier">main</span><span class="hl-default">/</span><span class="hl-identifier">src</span><span class="hl-default">/</span><span class="hl-identifier">public</span><span class="hl-default">/</span><span class="hl-identifier">favicon</span><span class="hl-default">.</span><span class="hl-identifier">png</span>
@@ -652,10 +645,10 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">TraskTrove</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Gestor</span> <span class="hl-identifier">de</span> <span class="hl-identifier">tasques</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Gestor</span> <span class="hl-identifier">de</span> <span class="hl-identifier">tareas</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8083</i>
       <span class="hl-identifier">tags</span><span class="hl-default">:</span>
-        <span class="hl-default">-</span> <span class="hl-identifier">diari</span>
+        <span class="hl-default">-</span> <span class="hl-identifier">diario</span>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">raw</span><span class="hl-default">.</span><span class="hl-identifier">githubusercontent</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">dohsimpson</span><span class="hl-default">/</span><span class="hl-identifier">TaskTrove</span><span class="hl-default">/</span><span class="hl-identifier">f5b9550096d6e6190dd12a82af487adcea66be06</span><span class="hl-default">/</span><span class="hl-identifier">apps</span><span class="hl-default">/</span><span class="hl-identifier">web</span><span class="hl-default">/</span><span class="hl-identifier">public</span><span class="hl-default">/</span><span class="hl-identifier">icon</span><span class="hl-default">-rounded</span><span class="hl-default">.</span><span class="hl-identifier">svg</span>
         <span class="hl-identifier">wrap</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
@@ -663,10 +656,10 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">EigenFocus</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Gesti</span><span class="hl-default">�</span><span class="hl-default">�</span> <span class="hl-identifier">de</span> <span class="hl-identifier">productivitat</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Gesti</span><span class="hl-default">ó</span><span class="hl-identifier">n</span> <span class="hl-identifier">de</span> <span class="hl-identifier">productividad</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8084</i>
       <span class="hl-identifier">tags</span><span class="hl-default">:</span>
-        <span class="hl-default">-</span> <span class="hl-identifier">diari</span>
+        <span class="hl-default">-</span> <span class="hl-identifier">diario</span>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">raw</span><span class="hl-default">.</span><span class="hl-identifier">githubusercontent</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">Eigenfocus</span><span class="hl-default">/</span><span class="hl-identifier">eigenfocus</span><span class="hl-default">/</span><span class="hl-identifier">af844672e387dae8110f8ec00cdb152c606a3475</span><span class="hl-default">/</span><span class="hl-identifier">public</span><span class="hl-default">/</span><span class="hl-identifier">icon</span><span class="hl-default">.</span><span class="hl-identifier">svg</span>
         <span class="hl-identifier">wrap</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
@@ -674,7 +667,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Yamtrack</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Seguidor</span> <span class="hl-identifier">de</span> <span class="hl-identifier">mitjans</span> <span class="hl-identifier">de</span> <span class="hl-identifier">consum</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Seguidor</span> <span class="hl-identifier">de</span> <span class="hl-identifier">medios</span> <span class="hl-identifier">de</span> <span class="hl-identifier">consumo</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8087</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">FuzzyGrim</span><span class="hl-default">/</span><span class="hl-identifier">Yamtrack</span><span class="hl-default">/</span><span class="hl-identifier">blob</span><span class="hl-default">/</span><i class="hl-number">9098</i><span class="hl-identifier">ced3cd2f5801649274f25694afbf6f1365bd</span><span class="hl-default">/</span><span class="hl-identifier">src</span><span class="hl-default">/</span><span class="hl-identifier">static</span><span class="hl-default">/</span><span class="hl-identifier">favicon</span><span class="hl-default">/</span><span class="hl-identifier">android</span><span class="hl-default">-chrome</span><i class="hl-number">-192</i><span class="hl-identifier">x192</span><span class="hl-default">.</span><span class="hl-identifier">png</span><span class="hl-default">?</span><span class="hl-identifier">raw</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
@@ -683,7 +676,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">LubeLogger</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Registre</span> <span class="hl-identifier">digital</span> <span class="hl-identifier">dels</span> <span class="hl-identifier">teus</span> <span class="hl-identifier">vehicles</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Registro</span> <span class="hl-identifier">digital</span> <span class="hl-identifier">de</span> <span class="hl-identifier">tus</span> <span class="hl-identifier">veh</span><span class="hl-default">í</span><span class="hl-identifier">culos</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8088</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">hargata</span><span class="hl-default">/</span><span class="hl-identifier">lubelog</span><span class="hl-default">/</span><span class="hl-identifier">blob</span><span class="hl-default">/</span><span class="hl-identifier">main</span><span class="hl-default">/</span><span class="hl-identifier">wwwroot</span><span class="hl-default">/</span><span class="hl-identifier">defaults</span><span class="hl-default">/</span><span class="hl-identifier">lubelogger_maskable_icon_192</span><span class="hl-default">.</span><span class="hl-identifier">png</span><span class="hl-default">?</span><span class="hl-identifier">raw</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
@@ -692,7 +685,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Dashdot</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Panell</span> <span class="hl-identifier">de</span> <span class="hl-identifier">control</span> <span class="hl-identifier">del</span> <span class="hl-identifier">servidor</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Panel</span> <span class="hl-identifier">de</span> <span class="hl-identifier">control</span> <span class="hl-identifier">del</span> <span class="hl-identifier">servidor</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8093</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">MauriceNino</span><span class="hl-default">/</span><span class="hl-identifier">dashdot</span><span class="hl-default">/</span><span class="hl-identifier">blob</span><span class="hl-default">/</span><span class="hl-identifier">main</span><span class="hl-default">/</span><span class="hl-identifier">apps</span><span class="hl-default">/</span><span class="hl-identifier">docs</span><span class="hl-default">/</span><span class="hl-identifier">static</span><span class="hl-default">/</span><span class="hl-identifier">img</span><span class="hl-default">/</span><span class="hl-identifier">logo512</span><span class="hl-default">.</span><span class="hl-identifier">png</span><span class="hl-default">?</span><span class="hl-identifier">raw</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
@@ -701,7 +694,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Mealie</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Gestor</span> <span class="hl-identifier">de</span> <span class="hl-identifier">receptes</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Gestor</span> <span class="hl-identifier">de</span> <span class="hl-identifier">recetas</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">9925</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">mealie</span><span class="hl-default">-recipes</span><span class="hl-default">/</span><span class="hl-identifier">mealie</span><span class="hl-default">/</span><span class="hl-identifier">blob</span><span class="hl-default">/</span><span class="hl-identifier">mealie</span><span class="hl-default">-next</span><span class="hl-default">/</span><span class="hl-identifier">frontend</span><span class="hl-default">/</span><span class="hl-identifier">static</span><span class="hl-default">/</span><span class="hl-identifier">icon</span><span class="hl-default">.</span><span class="hl-identifier">png</span><span class="hl-default">?</span><span class="hl-identifier">raw</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
@@ -710,14 +703,14 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Mafl</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Panell</span> <span class="hl-identifier">central</span> <span class="hl-identifier">de</span> <span class="hl-identifier">tots</span> <span class="hl-identifier">els</span> <span class="hl-identifier">contenidors</span> <span class="hl-identifier">Docker</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Panel</span> <span class="hl-identifier">central</span> <span class="hl-identifier">de</span> <span class="hl-identifier">todos</span> <span class="hl-identifier">los</span> <span class="hl-identifier">contenedores</span> <span class="hl-identifier">Docker</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8094</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">raw</span><span class="hl-default">.</span><span class="hl-identifier">githubusercontent</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">hywax</span><span class="hl-default">/</span><span class="hl-identifier">mafl</span><span class="hl-default">/</span><span class="hl-identifier">f2166171b46f16c59b80204b717d6bb352567810</span><span class="hl-default">/</span><span class="hl-identifier">docs</span><span class="hl-default">/</span><span class="hl-identifier">public</span><span class="hl-default">/</span><span class="hl-identifier">logotype</span><span class="hl-default">.</span><span class="hl-identifier">svg</span>
         <span class="hl-identifier">wrap</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
       <span class="hl-identifier">status</span><span class="hl-default">:</span>
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">false</span>
-  <span class="hl-identifier">Eines</span><span class="hl-default">:</span>
+  <span class="hl-identifier">Herramientas</span><span class="hl-default">:</span>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">AdGuard</span> <span class="hl-identifier">Home</span>
       <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Servidor</span> <span class="hl-identifier">DNS</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.200</i>
@@ -727,34 +720,34 @@ h3://dns.nextdns.io/
       <span class="hl-identifier">status</span><span class="hl-default">:</span>
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">false</span>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">BentoPDF</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Conjunt</span> <span class="hl-identifier">d</span><i class="hl-string">&apos;eines per a PDF
-      link: http://192.168.0.19:8081
-      icon:
-        url: https://raw.githubusercontent.com/alam00000/bentopdf/36ebb3b429b0ae9b2b086b8c64b6c27af1057569/public/images/favicon.svg
-        wrap: true
-      status:
-        enabled: true
-        interval: 3600
-    - title: MeTube
-      description: Interfície web per a yt-dlp
-      link: http://192.168.0.19:8085
-      icon:
-        url: https://github.com/alexta69/metube/blob/96e1863a6891a4e18768581a3d3cdc1d87905b1f/ui/src/assets/icons/android-chrome-384x384.png?raw=true
-        wrap: true
-      status:
-        enabled: true
-        interval: 3600
-    - title: LanguageTool
-      description: Corrector de gramàtica, estil i ortografia
-      link: http://192.168.0.19:8086/v2/check
-      icon:
-        url: https://avatars.githubusercontent.com/u/5187764?s=200&amp;v=4
-        wrap: true
-      status:
-        enabled: true
-        interval: 3600
-    - title: Mazanoke
-      description: Optimitzador d&apos;</i><span class="hl-identifier">imatges</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Conjunto</span> <span class="hl-identifier">de</span> <span class="hl-identifier">herramientas</span> <span class="hl-identifier">para</span> <span class="hl-identifier">PDF</span>
+      <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8081</i>
+      <span class="hl-identifier">icon</span><span class="hl-default">:</span>
+        <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">raw</span><span class="hl-default">.</span><span class="hl-identifier">githubusercontent</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">alam00000</span><span class="hl-default">/</span><span class="hl-identifier">bentopdf</span><span class="hl-default">/</span><i class="hl-number">36</i><span class="hl-identifier">ebb3b429b0ae9b2b086b8c64b6c27af1057569</span><span class="hl-default">/</span><span class="hl-identifier">public</span><span class="hl-default">/</span><span class="hl-identifier">images</span><span class="hl-default">/</span><span class="hl-identifier">favicon</span><span class="hl-default">.</span><span class="hl-identifier">svg</span>
+        <span class="hl-identifier">wrap</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
+      <span class="hl-identifier">status</span><span class="hl-default">:</span>
+        <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
+        <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
+    <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">MeTube</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Interfaz</span> <span class="hl-identifier">web</span> <span class="hl-identifier">para</span> <span class="hl-identifier">yt</span><span class="hl-default">-dlp</span>
+      <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8085</i>
+      <span class="hl-identifier">icon</span><span class="hl-default">:</span>
+        <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">alexta69</span><span class="hl-default">/</span><span class="hl-identifier">metube</span><span class="hl-default">/</span><span class="hl-identifier">blob</span><span class="hl-default">/</span><i class="hl-number">96e1863</i><span class="hl-identifier">a6891a4e18768581a3d3cdc1d87905b1f</span><span class="hl-default">/</span><span class="hl-identifier">ui</span><span class="hl-default">/</span><span class="hl-identifier">src</span><span class="hl-default">/</span><span class="hl-identifier">assets</span><span class="hl-default">/</span><span class="hl-identifier">icons</span><span class="hl-default">/</span><span class="hl-identifier">android</span><span class="hl-default">-chrome</span><i class="hl-number">-384</i><span class="hl-identifier">x384</span><span class="hl-default">.</span><span class="hl-identifier">png</span><span class="hl-default">?</span><span class="hl-identifier">raw</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
+        <span class="hl-identifier">wrap</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
+      <span class="hl-identifier">status</span><span class="hl-default">:</span>
+        <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
+        <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
+    <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">LanguageTool</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Corrector</span> <span class="hl-identifier">de</span> <span class="hl-identifier">gram</span><span class="hl-default">á</span><span class="hl-identifier">tica</span><span class="hl-default">,</span> <span class="hl-identifier">estilo</span> <span class="hl-identifier">y</span> <span class="hl-identifier">ortograf</span><span class="hl-default">í</span><span class="hl-identifier">a</span>
+      <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8086</i><span class="hl-default">/</span><span class="hl-identifier">v2</span><span class="hl-default">/</span><span class="hl-identifier">check</span>
+      <span class="hl-identifier">icon</span><span class="hl-default">:</span>
+        <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">avatars</span><span class="hl-default">.</span><span class="hl-identifier">githubusercontent</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">u</span><span class="hl-default">/</span><i class="hl-number">5187764</i><span class="hl-default">?</span><span class="hl-identifier">s</span><span class="hl-default">=</span><i class="hl-number">200</i><span class="hl-operator">&amp;</span><span class="hl-identifier">v</span><span class="hl-default">=</span><i class="hl-number">4</i>
+        <span class="hl-identifier">wrap</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
+      <span class="hl-identifier">status</span><span class="hl-default">:</span>
+        <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
+        <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
+    <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Mazanoke</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Optimizador</span> <span class="hl-identifier">de</span> <span class="hl-identifier">im</span><span class="hl-default">á</span><span class="hl-identifier">genes</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8089</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">civilblur</span><span class="hl-default">/</span><span class="hl-identifier">mazanoke</span><span class="hl-default">/</span><span class="hl-identifier">blob</span><span class="hl-default">/</span><span class="hl-identifier">main</span><span class="hl-default">/</span><span class="hl-identifier">assets</span><span class="hl-default">/</span><span class="hl-identifier">images</span><span class="hl-default">/</span><span class="hl-identifier">android</span><span class="hl-default">-chrome</span><i class="hl-number">-192</i><span class="hl-identifier">x192</span><span class="hl-default">.</span><span class="hl-identifier">png</span><span class="hl-default">?</span><span class="hl-identifier">raw</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
@@ -763,7 +756,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Scrutiny</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Monitoritzaci</span><span class="hl-default">�</span><span class="hl-default">�</span> <span class="hl-identifier">de</span> <span class="hl-identifier">S</span><span class="hl-default">.</span><span class="hl-identifier">M</span><span class="hl-default">.</span><span class="hl-identifier">A</span><span class="hl-default">.</span><span class="hl-identifier">R</span><span class="hl-default">.</span><span class="hl-identifier">T</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Monitorizaci</span><span class="hl-default">ó</span><span class="hl-identifier">n</span> <span class="hl-identifier">de</span> <span class="hl-identifier">S</span><span class="hl-default">.</span><span class="hl-identifier">M</span><span class="hl-default">.</span><span class="hl-identifier">A</span><span class="hl-default">.</span><span class="hl-identifier">R</span><span class="hl-default">.</span><span class="hl-identifier">T</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8090</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">raw</span><span class="hl-default">.</span><span class="hl-identifier">githubusercontent</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">Starosdev</span><span class="hl-default">/</span><span class="hl-identifier">scrutiny</span><span class="hl-default">/</span><i class="hl-number">24</i><span class="hl-identifier">f6518a81a1c487251f1e8bc62cc28bf0074667</span><span class="hl-default">/</span><span class="hl-identifier">webapp</span><span class="hl-default">/</span><span class="hl-identifier">frontend</span><span class="hl-default">/</span><span class="hl-identifier">src</span><span class="hl-default">/</span><span class="hl-identifier">assets</span><span class="hl-default">/</span><span class="hl-identifier">images</span><span class="hl-default">/</span><span class="hl-identifier">logo</span><span class="hl-default">/</span><span class="hl-identifier">scrutiny</span><span class="hl-default">-logo-white</span><span class="hl-default">.</span><span class="hl-identifier">svg</span>
@@ -772,7 +765,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">Filewizardmon</span><span class="hl-default">/</span><span class="hl-identifier">comments</span><span class="hl-default">/</span><i class="hl-number">1</i><span class="hl-identifier">r8njh6</span><span class="hl-default">/</span><span class="hl-identifier">future_paradox_reshiram_concept</span><span class="hl-default">/</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Conversi</span><span class="hl-default">�</span><span class="hl-default">�</span> <span class="hl-identifier">de</span> <span class="hl-identifier">fitxers</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Conversi</span><span class="hl-default">ó</span><span class="hl-identifier">n</span> <span class="hl-identifier">de</span> <span class="hl-identifier">archivos</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">8092</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">name</span><span class="hl-default">:</span> <span class="hl-identifier">streamline</span><span class="hl-default">-plump</span><span class="hl-default">:</span><span class="hl-identifier">convert</span><span class="hl-default">-pdf</span><i class="hl-number">-1</i>
@@ -781,7 +774,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
     <span class="hl-default">-</span> <span class="hl-identifier">title</span><span class="hl-default">:</span> <span class="hl-identifier">ChangeDetection</span>
-      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Monitora</span> <span class="hl-identifier">p</span><span class="hl-default">�</span><span class="hl-default">�</span><span class="hl-identifier">gines</span> <span class="hl-identifier">web</span>
+      <span class="hl-identifier">description</span><span class="hl-default">:</span> <span class="hl-identifier">Monitoriza</span> <span class="hl-identifier">p</span><span class="hl-default">á</span><span class="hl-identifier">ginas</span> <span class="hl-identifier">web</span>
       <span class="hl-identifier">link</span><span class="hl-default">:</span> <span class="hl-identifier">http</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><i class="hl-number">192.168</i><i class="hl-number">.0</i><i class="hl-number">.19</i><span class="hl-default">:</span><i class="hl-number">5555</i>
       <span class="hl-identifier">icon</span><span class="hl-default">:</span>
         <span class="hl-identifier">url</span><span class="hl-default">:</span> <span class="hl-identifier">https</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-default">/</span><span class="hl-identifier">github</span><span class="hl-default">.</span><span class="hl-identifier">com</span><span class="hl-default">/</span><span class="hl-identifier">dgtlmoon</span><span class="hl-default">/</span><span class="hl-identifier">changedetection</span><span class="hl-default">.</span><span class="hl-identifier">io</span><span class="hl-default">/</span><span class="hl-identifier">blob</span><span class="hl-default">/</span><i class="hl-number">892</i><span class="hl-identifier">b645147e05b206af2ec952539593e6d57b9a7</span><span class="hl-default">/</span><span class="hl-identifier">changedetectionio</span><span class="hl-default">/</span><span class="hl-identifier">static</span><span class="hl-default">/</span><span class="hl-identifier">images</span><span class="hl-default">/</span><span class="hl-identifier">avatar</span><i class="hl-number">-256</i><span class="hl-identifier">x256</span><span class="hl-default">.</span><span class="hl-identifier">png</span><span class="hl-default">?</span><span class="hl-identifier">raw</span><span class="hl-default">=</span><span class="hl-identifier">true</span>
@@ -790,8 +783,7 @@ h3://dns.nextdns.io/
         <span class="hl-identifier">enabled</span><span class="hl-default">:</span> <span class="hl-identifier">true</span>
         <span class="hl-identifier">interval</span><span class="hl-default">:</span> <i class="hl-number">3600</i>
 </code></pre>
-<p><a id="haus-8095"></a></p>
-<h3 id="haus--8095-">Haus ~ :8095 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
+<h3 id="haus--8095">Haus ~ :8095</h3>
 <pre><code>services:
   haus:
     image: ghcr.io/remvze/haus:latest
@@ -800,11 +792,10 @@ h3://dns.nextdns.io/
         max-size: 1g
     restart: always
     ports:
-      - '8095:8080'
+      - &#x27;8095:8080&#x27;
 </code></pre>
-<p><a id="changedetection-5555"></a></p>
-<h3 id="changedetection--5555-">ChangeDetection ~ :5555 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Monitora pàgines web i t'envia una notificació quan detecta canvis en el contingut. Ho tinc configurat amb un bot de Telegram per enviar-me avisos automàtics quan apareixen productes a Wallapop.</p>
+<h3 id="changedetection--5555">ChangeDetection ~ :5555</h3>
+<p>Monitoriza páginas web y te envía una notificación cuando detecta cambios en el contenido. Lo tengo configurado con un bot de Telegram para enviarme avisos automáticos cuando aparecen productos en Wallapop.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">browser</span><span class="hl-default">-sockpuppet-chrome</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">dgtlmoon</span><span class="hl-default">/</span><span class="hl-identifier">sockpuppetbrowser</span><span class="hl-default">:</span><span class="hl-identifier">latest</span>
@@ -862,9 +853,8 @@ h3://dns.nextdns.io/
   <span class="hl-identifier">browser</span><span class="hl-default">-sockpuppet-chrome</span><span class="hl-default">:</span>
     <span class="hl-identifier">name</span><span class="hl-default">:</span> <span class="hl-identifier">browser</span><span class="hl-default">-sockpuppet-chrome</span>
 </code></pre>
-<p><a id="mealie-9925"></a></p>
-<h3 id="mealie--9925-">Mealie ~ :9925 <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h3>
-<p>Gestor de receptes de cuina, planificador de menjars i llistes de la compra.</p>
+<h3 id="mealie--9925">Mealie ~ :9925</h3>
+<p>Gestor de recetas de cocina, planificador de comidas y listas de la compra.</p>
 <pre><code class="language-bash"><span class="hl-identifier">services</span><span class="hl-default">:</span>
   <span class="hl-identifier">mealie</span><span class="hl-default">:</span>
     <span class="hl-identifier">image</span><span class="hl-default">:</span> <span class="hl-identifier">ghcr</span><span class="hl-default">.</span><span class="hl-identifier">io</span><span class="hl-default">/</span><span class="hl-identifier">mealie</span><span class="hl-default">-recipes</span><span class="hl-default">/</span><span class="hl-identifier">mealie</span><span class="hl-default">:</span><span class="hl-identifier">v3</span><i class="hl-number">.9</i><i class="hl-number">.2</i> <i class="hl-comment"># </i>
@@ -879,7 +869,7 @@ h3://dns.nextdns.io/
     <span class="hl-identifier">volumes</span><span class="hl-default">:</span>
       <span class="hl-default">-</span> <span class="hl-identifier">mealie</span><span class="hl-default">:</span><span class="hl-default">/</span><span class="hl-identifier">app</span><span class="hl-default">/</span><span class="hl-identifier">data</span><span class="hl-default">/</span>
     <span class="hl-identifier">environment</span><span class="hl-default">:</span>
-      <i class="hl-comment"># Set Backend ENV Variables Here</i>
+      <i class="hl-comment"># Establece aqu</i><i class="hl-comment">í</i><i class="hl-comment"> las variables de entorno del backend</i>
       <span class="hl-identifier">ALLOW_SIGNUP</span><span class="hl-default">:</span> <i class="hl-string">&quot;false&quot;</i>
       <span class="hl-identifier">PUID</span><span class="hl-default">:</span> <i class="hl-number">1000</i>
       <span class="hl-identifier">PGID</span><span class="hl-default">:</span> <i class="hl-number">1000</i>
@@ -889,19 +879,14 @@ h3://dns.nextdns.io/
   <span class="hl-identifier">mealie</span><span class="hl-default">:</span>
 </code></pre>
 
+</div>
+                </div>
             </div>
         </main>
     </div>
-<footer>
-<nav class="footer-nav">
-    <div class="nav-left">
-        CC BY-SA 4.0 / GPLv3
-    </div>
 
-    <div class="nav-center">
-    </div>
-
-    <div class="nav-right">
+    </main>
+        <footer class="window-footer">
         <input type="checkbox" class="toggle" title="Cambiar tema">
         <a href="https://github.com/alunya-cat/alunya-cat.github.io" aria-label="Github">
             <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -922,10 +907,10 @@ h3://dns.nextdns.io/
                 tac.aynula@tac
             </span>
         </label>
-    </div>
-</nav>
 </footer>
-</main>
+
+      </div>
+</div>
 <script>
     const themeToggle = document.querySelector('.theme-toggle-btn, .toggle');
     const currentTheme = localStorage.getItem('theme');
@@ -960,12 +945,129 @@ h3://dns.nextdns.io/
         selection.removeAllRanges();
         selection.addRange(range);
         document.execCommand('copy');
-        button.textContent = 'Copiat!';
+        button.textContent = '¡Copiado!';
         setTimeout(() => { button.textContent = 'Copiar'; }, 2000);
       });
       block.parentNode.insertBefore(button, block);
     });
   });
   </script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const tocLinks = Array.from(document.querySelectorAll('.toc-container a.toc-link'));
+    if (!tocLinks.length) return;
+
+    const scrollContainer = document.querySelector('.window-body');
+
+    const tocEntries = tocLinks.map((link) => {
+      const href = link.getAttribute('href') || '';
+      let id = href.startsWith('#') ? href.slice(1) : '';
+      try { id = decodeURIComponent(id); } catch (error) {}
+      const heading = id ? document.getElementById(id) : null;
+      return heading ? { link, heading } : null;
+    }).filter(Boolean);
+
+    if (!tocEntries.length) return;
+
+    let activeLink = null;
+    const setActive = (entry) => {
+      if (!entry || entry.link === activeLink) return;
+      if (activeLink) {
+        activeLink.classList.remove('is-active');
+        activeLink.removeAttribute('aria-current');
+      }
+      activeLink = entry.link;
+      activeLink.classList.add('is-active');
+      activeLink.setAttribute('aria-current', 'location');
+    };
+
+    const getViewport = () => {
+      if (scrollContainer) {
+        return {
+          top: scrollContainer.getBoundingClientRect().top,
+          height: scrollContainer.clientHeight,
+          scrollTop: scrollContainer.scrollTop,
+          scrollHeight: scrollContainer.scrollHeight
+        };
+      }
+      return {
+        top: 0,
+        height: window.innerHeight,
+        scrollTop: window.scrollY,
+        scrollHeight: document.documentElement.scrollHeight
+      };
+    };
+
+    const updateActiveToc = () => {
+      const view = getViewport();
+      const offset = Math.min(view.height * 0.28, 180);
+      let current = tocEntries[0];
+
+      for (const entry of tocEntries) {
+        const top = entry.heading.getBoundingClientRect().top - view.top;
+        if (top <= offset) {
+          current = entry;
+        } else {
+          break;
+        }
+      }
+
+      if (view.scrollTop + view.height >= view.scrollHeight - 2) {
+        current = tocEntries[tocEntries.length - 1];
+      }
+
+      setActive(current);
+    };
+
+    let ticking = false;
+    const requestUpdate = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        updateActiveToc();
+        ticking = false;
+      });
+    };
+
+    const scrollTarget = scrollContainer || window;
+    scrollTarget.addEventListener('scroll', requestUpdate, { passive: true });
+    window.addEventListener('resize', requestUpdate);
+    updateActiveToc();
+  });
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const titlebar = document.querySelector('.titlebar');
+    const menuToggle = document.querySelector('.titlebar-menu-toggle');
+    const siteNav = document.getElementById('site-nav');
+    if (!titlebar || !menuToggle || !siteNav) return;
+
+    const setMenu = (open) => {
+      titlebar.classList.toggle('menu-open', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    };
+
+    menuToggle.addEventListener('click', () => {
+      setMenu(!titlebar.classList.contains('menu-open'));
+    });
+
+    siteNav.addEventListener('click', (event) => {
+      if (event.target.closest('a')) setMenu(false);
+    });
+
+    document.addEventListener('click', (event) => {
+      if (titlebar.classList.contains('menu-open') && !titlebar.contains(event.target)) {
+        setMenu(false);
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && titlebar.classList.contains('menu-open')) {
+        setMenu(false);
+      }
+    });
+  });
+</script>
 </body>
 </html>

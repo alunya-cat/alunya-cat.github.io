@@ -1,10 +1,11 @@
 ---
-title: Estilogràfiques
+title: Estilográficas
 description: 
 date: 2026-01-20
 update: 
 keywords: []
 draft: true
+type: article
 ---
 
 ## Jinhao 80 - 3/5 (6€) - Rota.

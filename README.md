@@ -1,75 +1,71 @@
-El següent text està escrit en català, si vols un altre idioma fes ús de la IA o aprèn l'idioma en el qual m'expresso.
-
-El siguiente texto está escrito en catalán, si quieres otro idioma haz uso de la IA o aprende el idioma en el cual me expreso.
-
-The following text is written in catalan, if you want another language use the AI ​​or learn the language in which I express myself.
+El siguiente texto está escrito en castellano. Si quieres otro idioma, haz uso de la IA o aprende el idioma en el cual me expreso.
 
 ---
 
-Aquest repositori alberga el contingut de https://alunya-cat.github.io. Us ensenyaré pas a pas com tindre un blog semblant sense que tinguis cap mena de coneixement tecnològic anterior, el qual per cert jo no tinc.
+Este repositorio alberga el contenido de https://alunya-cat.github.io. Os enseñaré paso a paso cómo tener un blog parecido sin que tengas ningún tipo de conocimiento tecnológico previo, el cual por cierto yo no tengo.
 
-# Creem la nostra carpeta amb el compilador de Luasmith
+# Creamos nuestra carpeta con el compilador de Luasmith
 
-1. Afegim el fitxer **luasmith** que el podem descarregar del seu autor [original](https://github.com/jaredkrinke/luasmith/).
-2. Reorganitzem el contingut de la carpeta de la següent forma on *content* tindrà el contingut dels fitxers MarkDown. Recomano tindre els fitxers .md sense espais i utilitzar els guions com alternativa perquè sino quan es generi l'URL apareixerà *%20* on hauria d'haver-hi un espai.
-3. Executem `./luasmith catala` i trobarem els fitxers generats en format HTML.
+1. Añadimos el archivo **luasmith** que podemos descargar de su autor [original](https://github.com/jaredkrinke/luasmith/).
+2. Reorganizamos el contenido de la carpeta de la siguiente forma, donde *content* tendrá el contenido de los archivos Markdown. Recomiendo tener los archivos .md sin espacios y utilizar los guiones como alternativa porque, si no, cuando se genere la URL aparecerá *%20* donde debería haber un espacio.
+3. Ejecutamos `./luasmith catala` y encontraremos los archivos generados en formato HTML.
 
-# Connectem el repositori de Github amb la nostra carpeta
+# Conectamos el repositorio de Github con nuestra carpeta
 
-1. Òbviament, ja tenim el repositori creat i **git** configurat al nostre ordinador.
-2. Fem un seguit de comandaments:
+1. Obviamente, ya tenemos el repositorio creado y **git** configurado en nuestro ordenador.
+2. Hacemos una serie de comandos:
 
-|Comandament     |  Què fa   |
+| Comando     |  Qué hace   |
 | --- | --- |
 |  `git init`   |   Genera *.git*  |
-| `git branch -M main`|Especifica l'ús de la branca **main**|
-| `git add .`| Preparem els fitxers |
-| `git config user.name "usuari"`| Configurem l'usuari |
-| `git config user.email "correu@exemple.cat"`|Configurem el correu|
+| `git branch -M main`| Especifica el uso de la rama **main** |
+| `git add .`| Preparamos los archivos |
+| `git config user.name "usuario"`| Configuramos el usuario |
+| `git config user.email "correo@ejemplo.cat"`| Configuramos el correo |
 
-3. Tenim el repositori llest per pujar-lo a Github, però no tenim la connexió feta.
-	1. Primer creem la clau SSH al nostre ordinador amb  `ssh-keygen -t ed25519 -C "correu@exemple.cat"`.
-	2. Activem l'agent SSH i agreguem la nostra clau:
+3. Tenemos el repositorio listo para subirlo a Github, pero no tenemos la conexión hecha.
+	1. Primero creamos la clave SSH en nuestro ordenador con  `ssh-keygen -t ed25519 -C "correo@ejemplo.cat"`.
+	2. Activamos el agente SSH y agregamos nuestra clave:
 	`eval "$(ssh-agent -s)"`
 	`ssh-add ~/.ssh/id_ed25519`
-	3. Copiem la nostra clau sencera per després anar-hi a Github: `cat ~/.ssh/id_ed25519.pub`.
-	4. Anem a *GitHub Settings > SSH and GPG keys > New SSH Key* i copiem la nostra clau única.
+	3. Copiamos nuestra clave entera para luego ir a Github: `cat ~/.ssh/id_ed25519.pub`.
+	4. Vamos a *GitHub Settings > SSH and GPG keys > New SSH Key* y copiamos nuestra clave única.
 
-4. Li diem al nostre ordinador que faci ús de la connexió SSH amb `git remote set-url origin git@github.com:USUARI/PROJECTE.git`.
-5. Confirmem la connexió amb Github mitjançant `ssh -T git@github.com`. 
+4. Le decimos a nuestro ordenador que haga uso de la conexión SSH con `git remote set-url origin git@github.com:USUARIO/PROYECTO.git`.
+5. Confirmamos la conexión con Github mediante `ssh -T git@github.com`. 
 
-# Pugem la nostra carpeta a Github
+# Subimos nuestra carpeta a Github
 
-Amb els fitxers ja preparats de `git add .` guardem els canvis amb `git commit -m "el teu missatge"` i els pugem amb `git push -u origin main`.
+Con los archivos ya preparados de `git add .` guardamos los cambios con `git commit -m "tu mensaje"` y los subimos con `git push -u origin main`.
 
-Ja tenim tots els fitxers que volíem a Github, però *Github Pages* no és capaç de construir el lloc web quan els fitxers *.html* es troben dintre d'una subcarpeta. 
-- Podem especificar amb **git** una branca per *gh-pages* amb `git subtree push --prefix out origin gh-pages` on **out** és la nostra carpeta on es troben els fitxers generats per *luasmith*.
-- Li hem de dir a *Github Pages* que faci ús d'aquesta branca entrant a *Repository Settings > Pages > Deploy from branch > gh-pages*.
+Ya tenemos todos los archivos que queríamos en Github, pero *Github Pages* no es capaz de construir el sitio web cuando los archivos *.html* se encuentran dentro de una subcarpeta. 
+- Podemos especificar con **git** una rama para *gh-pages* con `git subtree push --prefix out origin gh-pages`, donde **out** es nuestra carpeta donde se encuentran los archivos generados por *luasmith*.
+- Tenemos que decirle a *Github Pages* que haga uso de esa rama entrando en *Repository Settings > Pages > Deploy from branch > gh-pages*.
 
-# Llestos
+# Listos
 
-Ara cada cop que modifiquem els continguts de la carpeta *content* amb Obsidian.MD haurem d'executar el fitxer *luasmith* per generar els fitxers de la carpeta *out* que seran pujats a Github mitjançant **git**. 
+Ahora cada vez que modifiquemos los contenidos de la carpeta *content* con Obsidian.MD tendremos que ejecutar el archivo *luasmith* para generar los archivos de la carpeta *out* que serán subidos a Github mediante **git**. 
 
 
-|  Taula resum: |
+|  Tabla resumen: |
 | --- |
 |   ./luasmith catala  |
 | git add . |
-| git commit -m "missatge"|
+| git commit -m "mensaje" |
 | git push -u origin main |
 
-## Contingut i llicències
+## Contenido y licencias
 
-Aquest projecte opera sota una **doble llicència** per separar el codi del contingut editorial:
+Este proyecto opera bajo una **doble licencia** para separar el código del contenido editorial:
 
-1. **Codi del Tema**
-Tot el codi font desenvolupat per a aquest tema està llicenciat sota la **GNU General Public License v3.0 (GPLv3)**.
-Això garanteix que el programari romangui lliure i obert per a tothom.
-Pots consultar el text complet a l'arxiu [LICENSE](LICENSE).
+1. **Código del Tema**
+Todo el código fuente desarrollado para este tema está licenciado bajo la **GNU General Public License v3.0 (GPLv3)**.
+Esto garantiza que el software permanezca libre y abierto para todo el mundo.
+Puedes consultar el texto completo en el archivo [LICENSE](LICENSE).
 
-2. **Contingut (Articles i Textos)**
-Tret que s'indiqui el contrari, el contingut dels articles, les entrades del blog i la documentació està subjecte a la llicència **Creative Commons Reconeixement-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
+2. **Contenido (Artículos y Textos)**
+Salvo que se indique lo contrario, el contenido de los artículos, las entradas del blog y la documentación está sujeto a la licencia **Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
 
-Això significa que ets lliure de compartir i adaptar el contingut, sempre que donis el crèdit adequat i distribueixis les teves contribucions sota la mateixa llicència.
+Esto significa que eres libre de compartir y adaptar el contenido, siempre que des el crédito adecuado y distribuyas tus contribuciones bajo la misma licencia.
 
-[![CC BY-SA 4.0](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/deed.ca)
+[![CC BY-SA 4.0](https://i.creativecommons.org/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/deed.es)

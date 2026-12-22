@@ -6,7 +6,7 @@ return {
     
     msg = "LOG: Compilación estática finalizada con éxito.",
     
-    -- Mon (1) / Tue (1+2) / Wed (1+2+3) / Thu (1) / Fri (1+2) / Sat (1) / Sun (1+2+3)
+    -- Lun (1) / Mar (1+2) / Mié (1+2+3) / Jue (1) / Vie (1+2) / Sáb (1) / Dom (1+2+3)
     -- Histórico de Pomodoros (Formato: "YYYY-MM-DD" = cantidad)
     pomodoros = {
         ["2026-07-05"] = 4,

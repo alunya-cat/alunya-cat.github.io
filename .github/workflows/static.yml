@@ -1,43 +1,43 @@
-# Simple workflow for deploying static content to GitHub Pages
-name: Deploy static content to Pages
+# Flujo de trabajo sencillo para desplegar contenido estático en GitHub Pages
+name: Desplegar contenido estático en Pages
 
 on:
-  # Runs on pushes targeting the default branch
+  # Se ejecuta con los pushes dirigidos a la rama predeterminada
   push:
     branches: ["main"]
 
-  # Allows you to run this workflow manually from the Actions tab
+  # Permite ejecutar este flujo de trabajo manualmente desde la pestaña Actions
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
+# Establece los permisos de GITHUB_TOKEN para permitir el despliegue en GitHub Pages
 permissions:
   contents: read
   pages: write
   id-token: write
 
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
+# Permite solo un despliegue concurrente, omitiendo las ejecuciones en cola entre la ejecución en curso y la última en cola.
+# Sin embargo, NO canceles las ejecuciones en curso, ya que queremos permitir que estos despliegues de producción se completen.
 concurrency:
   group: "pages"
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job since we're just deploying
+  # Un único trabajo de despliegue, ya que solo estamos desplegando
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Obtener código
         uses: actions/checkout@v4
-      - name: Setup Pages
+      - name: Configurar Pages
         uses: actions/configure-pages@v5
-      - name: Upload artifact
+      - name: Subir artefacto
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
+          # Subir todo el repositorio
           path: '.'
-      - name: Deploy to GitHub Pages
+      - name: Desplegar en GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

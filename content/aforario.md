@@ -4,6 +4,7 @@ description: Recopilatorio de textos.
 date: 1970-01-01
 update: Modificado el 2026-08-02
 keywords: [blog]
+type: page
 ---
 
 [TOC]

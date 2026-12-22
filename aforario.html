@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ca-ES">
+<html lang="es-ES">
 <head>
 <meta charset="utf-8" />
 <title>Alunya</title>
@@ -12,67 +12,77 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
-<main>
-<header class="nav-header">
-    <aside class="profile-section">
-        <a href="https://alunya.cat/">
-        <div class="profile-header">
-            <div class="avatar-container">
-                <img src="https://alunya.cat/logo-b.png" alt="Alunya" class="avatar">
-            </div>
-            <div class="profile-text">
-                <h1>Alunya</a></h1>
-                <div class="avatar-description">
-                    El valor d'intentar-ho.
-                </div>
-            </div>
-        </div>
+<div class="app-frame">
+  <div class="window">
+    <a href="#content" class="skip-link">Saltar al contenido</a>
+    <header class="titlebar">
+      <div class="titlebar-lights">
+        <span class="traffic traffic-red" aria-hidden="true"></span>
+        <span class="traffic traffic-yellow" aria-hidden="true"></span>
+        <span class="traffic traffic-green" aria-hidden="true"></span>
+        <a class="back sketch-trigger" href="index.html" aria-label="Inicio">
+          <svg viewBox="0 0 88 44" width="88" height="44" class="sketch back-thread" style="--stroke:1.5;--n:2" aria-hidden="true" focusable="false">
+            <path d="M86 22 L79 22 C72.5 22 71 33.5 62 33.5 C53 33.5 51 10.5 42 10.5 C33 10.5 31 33.5 22 33.5 C15 33.5 14 22 10 22 L4.8 22" pathLength="100" class="mark mark-path" style="--i:0"></path>
+            <path d="M8.4 18.4 L4.8 22 L8.4 25.6" pathLength="100" class="mark mark-path" style="--i:1"></path>
+          </svg>
+          <span class="back-label">Inicio</span>
         </a>
-        <div class="nav-links">
-            <a href="_usos.html">Usos</a>
-            <span class="separator">/</span>
-            <a href="_colofo.html">Colofò</a>
-            <span class="separator">/</span>
-            <a href="books.html">Lecturas</a>
-            <span class="separator">/</span>
-            <a href="status.html">Sobre mi</a>
-        </div>
-    </aside>
-</header>
-<div class="wrapper">
+      </div>
+            <nav id="site-nav" class="nav-links" aria-label="Navegación principal">
+                <a href="usos.html">Usos</a>
+                <a href="colofon.html">Colofón</a>
+                <a href="books.html">Lecturas</a>
+                <a href="status.html">Sobre mi</a>
+              </nav>
+      <button class="titlebar-menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+            <a class="titlebar-logo" href="https://alunya.cat/" aria-label="Alunya">
+        <img src="https://alunya.cat/logo.png" alt="Alunya">
+      </a>
+    </header>
+    <main id="content" tabindex="-1" class="window-body">
+      <div class="wrapper post-wrapper">
         <main>
-            <div class="block">
-                <h1 class="post-title">Aforario</h1>
-                <p class="post-description">Recopilatorio de textos.</p>
-                <div class="post-meta">
-                    <time datetime="1970-01-01">1 de gener de 1970</time>
-                    · 9 min
-                    · <span style="float:none;">(Modificado el 2026-08-02)</span>
-                    · <a href="topics/blog.html">#blog</a>
+            <div class="block post-block">
+                <header class="post-header">
+                    <h1 class="post-title">Aforario</h1>
+                    
+                    <p class="post-description">Recopilatorio de textos.</p>
+                    
+                    <div class="post-meta">
+                        <time datetime="1970-01-01">1 de enero de 1970</time>
+                        · 9 min
+                        · <span style="float:none;">(Modificado el 2026-08-02)</span>
+                        · <a href="topics/blog.html">#blog</a>
 
-                </div>
+                    </div>
+                </header>
                 <hr>
-                <div id="toc" class="toc-container">
-  <p class="toc-title">Continguts</p>
-  <ul>
-<li class="toc-h1"><a href="#el-retorno-de-los-brujos-louis-pauwels">El retorno de los brujos - Louis Pauwels</a></li>
-<li class="toc-h1"><a href="#el-juego-del-ángel-carlos-ruiz-zafón">El juego del ángel - Carlos Ruiz Zafón</a></li>
-<li class="toc-h1"><a href="#la-sombra-del-viento-carlos-ruiz-zafón">La sombra del viento - Carlos Ruiz Zafón</a></li>
-<li class="toc-h1"><a href="#preludio-a-la-fundación-isaac-asimov">Preludio a la Fundación - Isaac Asimov</a></li>
-<li class="toc-h1"><a href="#fahrenheit-451-ray-bradbury">Fahrenheit 451 - Ray Bradbury</a></li>
-<li class="toc-h1"><a href="#rebelión-en-la-granja-george-orwell">Rebelión en la granja - George Orwell</a></li>
-<li class="toc-h1"><a href="#1984-george-orwell">1984 - George Orwell</a></li>
-<li class="toc-h1"><a href="#un-mundo-feliz-aldous-huxley">Un mundo feliz - Aldous Huxley</a></li>
-<li class="toc-h1"><a href="#el-anarquista-que-se-llamaba-como-yo-pablo-martín-sánchez">El anarquista que se llamaba como yo - Pablo Martín Sánchez</a></li>
-  </ul>
+                <div class="post-body">
+                    <div id="toc" class="toc-container">
+<nav class="toc-nav" aria-label="Tabla de contenidos">
+<div class="toc-level">
+<div class="toc-item"><a href="#el-retorno-de-los-brujos---louis-pauwels" class="toc-link">El retorno de los brujos - Louis Pauwels</a></div>
+<div class="toc-item"><a href="#el-juego-del-ngel---carlos-ruiz-zafn" class="toc-link">El juego del ángel - Carlos Ruiz Zafón</a></div>
+<div class="toc-item"><a href="#la-sombra-del-viento---carlos-ruiz-zafn" class="toc-link">La sombra del viento - Carlos Ruiz Zafón</a></div>
+<div class="toc-item"><a href="#preludio-a-la-fundacin---isaac-asimov" class="toc-link">Preludio a la Fundación - Isaac Asimov</a></div>
+<div class="toc-item"><a href="#fahrenheit-451---ray-bradbury" class="toc-link">Fahrenheit 451 - Ray Bradbury</a></div>
+<div class="toc-item"><a href="#rebelin-en-la-granja---george-orwell" class="toc-link">Rebelión en la granja - George Orwell</a></div>
+<div class="toc-item"><a href="#1984---george-orwell" class="toc-link">1984 - George Orwell</a></div>
+<div class="toc-item"><a href="#un-mundo-feliz---aldous-huxley" class="toc-link">Un mundo feliz - Aldous Huxley</a></div>
+<div class="toc-item"><a href="#el-anarquista-que-se-llamaba-como-yo---pablo-martn-snchez" class="toc-link">El anarquista que se llamaba como yo - Pablo Martín Sánchez</a></div>
 </div>
-<p><a id="el-retorno-de-los-brujos-louis-pauwels"></a></p>
-<h1 id="el-retorno-de-los-brujos---louis-pauwels-">El retorno de los brujos - Louis Pauwels <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+
+</nav>
+</div>
+<div class="post-content">
+
+<h1 id="el-retorno-de-los-brujos---louis-pauwels">El retorno de los brujos - Louis Pauwels</h1>
 <blockquote>
 <p>Quien siente la necesidad de enseñar, no vive enteramente su doctrina y no ha llegado a la cima de la iniciación.</p>
 </blockquote>
-<p><a id="el-juego-del-ángel-carlos-ruiz-zafón"></a></p>
-<h1 id="el-juego-del-ngel---carlos-ruiz-zafn-">El juego del ángel - Carlos Ruiz Zafón <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="el-juego-del-ngel---carlos-ruiz-zafn">El juego del ángel - Carlos Ruiz Zafón</h1>
 <blockquote>
 <p>Pero hay muchas personas que tienen talento y ganas, y muchas de ellas nunca llegan a nada. Ése es sólo el principio para hacer cualquier cosa en la vida. El talento natural es como la fuerza de un atleta. Se puede nacer con más o menos facultades, pero nadie llega a ser un atleta sencillamente porque ha nacido alto o fuerte o rápido. Lo que hace al atleta, o al artista, es el trabajo, el oficio y la técnica. La inteligencia con la que naces es simplemente munición. Para llegar a hacer algo con ella es necesario que transformes tu mente en una arma de precisión. -¿Y lo del símil bélico? -Toda obra de arte es agresiva, Isabella. Y toda vida de artista es una pequeña o gran guerra, empezando con uno mismo y sus limitaciones. Para llegar a cualquier cosa que te propongas hace falta primero la ambición y luego el talento, el conocimiento y, finalmente, la oportunidad.</p>
 </blockquote>
@@ -82,21 +92,18 @@
 <blockquote>
 <p>Está en nuestra naturaleza sobrevivir. La fe es una respuesta instintiva a aspectos de la existencia que no podemos explicar de otro modo, bien sea el vacío moral que percibimos del universo, la certeza de la muerte, el misterio del origen de las cosas o el sentido de nuestra propia vida, o la ausencia de él. Son aspectos elementales y de extraordinaria sencillez, pero nuestras propias limitaciones nos impiden responder de un modo inequívoco a esas preguntas y por ese motivo generamos, como defensa, una respuesta emocional. Es simple y pura biología. -Según usted, entonces, todas las creencias o ideales no serían más que una ficción. -Toda interpretación u observación de la realidad lo es por necesidad. En este caso, el problema radica en que el hombre es un animal moral abandonadO en un universo amoral y condenado a una existencia finita y sin otro significado que perpetuar el ciclo natural de la especie. Es imposible sobrevivir en un estado prolongado de realidad, al menos para un ser humano. Pasamos buena parte de nuestras vidas soñando, sobre todo cuando estamos despiertos. Como digo, simple biología.</p>
 </blockquote>
-<p><a id="la-sombra-del-viento-carlos-ruiz-zafón"></a></p>
-<h1 id="la-sombra-del-viento---carlos-ruiz-zafn-">La sombra del viento - Carlos Ruiz Zafón <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="la-sombra-del-viento---carlos-ruiz-zafn">La sombra del viento - Carlos Ruiz Zafón</h1>
 <blockquote>
 <p>El aya sabía que quien quiere de verdad quiere en silencio, con hechos y nunca con palabras.</p>
 </blockquote>
 <blockquote>
 <p>Ni hablar. Las estadísticas lo demuestran: más gente muere en la cama que en la trinchera.</p>
 </blockquote>
-<p><a id="preludio-a-la-fundación-isaac-asimov"></a></p>
-<h1 id="preludio-a-la-fundacin---isaac-asimov-">Preludio a la Fundación - Isaac Asimov <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="preludio-a-la-fundacin---isaac-asimov">Preludio a la Fundación - Isaac Asimov</h1>
 <blockquote>
 <p>La gente cree que todo está bien y que las dificultades de los siglos pasados han terminado porque no hay insurrecciones y las cosas parecen tranquilas. No obstante, también las luchas políticas, los alzamientos y el desasosiego son indicios de cierta vitalidad. Pero ahora se está produciendo un cansancio general. Todo parece tranquilo, y no ocurre así porque la gente esté satisfecha y viva con prosperidad, sino porque se siente cansada y se ha rendido.</p>
 </blockquote>
-<p><a id="fahrenheit-451-ray-bradbury"></a></p>
-<h1 id="fahrenheit-451---ray-bradbury-">Fahrenheit 451 - Ray Bradbury <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="fahrenheit-451---ray-bradbury">Fahrenheit 451 - Ray Bradbury</h1>
 <blockquote>
 <p>Si no quieres que un hombre se sienta políticamente desgraciado, no le enseñes dos aspectos de una misma cuestión, pues le preocuparás; enséñale solo uno. O, mejor aún, no le muestres ninguno. Haz que olvide que existe una cosa llamada guerra. Si el gobierno es poco eficiente, excesivamente intelectual o aficionado a aumentar los impuestos, que lo sea pero sobre todo que la gente no se preocupe por ello. Dale a la gente concursos que puedan ganar recordando la letra de las canciones más populares, o los nombres de las capitales de estado o cuánto maíz produjo Iowa el año pasado. Atibórrala de datos no combustibles, lánzales encima tantos &quot;hechos&quot; que se sientan abrumados, pero totalmente al día en cuanto a información. Entonces, tendrán la sensación de que piensan, de que se mueven sin moverse, y serán felices, porque los hechos de esta naturaleza no cambian. No les des ninguna materia delicada como la filosofía o sociología para que empiecen a atar cabos. Por ese camino se llega a la melancolía.</p>
 </blockquote>
@@ -106,8 +113,7 @@
 <blockquote>
 <p>Cuando murió, de pronto me di cuenta de que no lloraba por él, sino por las cosas que hacía. Formaba parte de nosotros, y cuando murió, todas las actividades se interrumpieron, y nadie era capaz de hacerlas como él. La noche en que falleció, el mundo sufrió una pérdida de diez millones de buenas acciones.</p>
 </blockquote>
-<p><a id="rebelión-en-la-granja-george-orwell"></a></p>
-<h1 id="rebelin-en-la-granja---george-orwell-">Rebelión en la granja - George Orwell <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="rebelin-en-la-granja---george-orwell">Rebelión en la granja - George Orwell</h1>
 <blockquote>
 <p>¡Camaradas! -gritó-. Espero que no penséis que los cerdos hacemos esto con espíritu de egoísmo y de privilegio. La verdad es que a muchos no nos gustan la leche ni las manzanas. A mi, por ejemplo, no me gustan. El único objetivo que tenemos, al comer esas cosas, es preservar nuestra salud. La leche y las manzanas (lo ha demostrado la ciencia, camaradas) contienen sustancias totalmente necesarias para el bienestar del cerdo. Los cerdos trabajamos con el cerebro. La gestión y la organización de esta granja depende de nosotros. Día y noche velamos por vuestro bienestar. Es por vuestro bien que bebemos leche y comemos las manzanas.</p>
 </blockquote>
@@ -117,13 +123,11 @@
 <blockquote>
 <p>Sus luchas y sus dificultades eran las mismas. ¿Acaso el problema laboral no es el mismo en todas las partes? Pareció que el señor Pilkington estaba a punto de soltar alguna ocurrencia cuidadosamente preparada, pero por un momento le produjo tanta hilaridad que no pudo contenerla. Después de mucho reír y toser, mientras se le enrojecían las diversas papadas, logró por fin hablas: -¡Usted tiene que lidiar con los animales inferiores -dijo-, y nosotros con las clases inferiores! Esa agudeza los hizo reír con ganas, y el señor Pilkington volvió a felicitar a los cerdos por las bajas raciones, las largas horas de trabajo y la ausencia general de mimos que había observado en la Granja Animal.</p>
 </blockquote>
-<p><a id="1984-george-orwell"></a></p>
-<h1 id="1984---george-orwell-">1984 - George Orwell <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="1984---george-orwell">1984 - George Orwell</h1>
 <blockquote>
 <p>Y, si todos aceptaban la mentira impuesta por el Partido -si todos los archivos contaban la misma mentira-, la mentira pasaba a la historia y se convertía en verdad. &quot;Quien controla el pasado -decía la consigna del Partido- controla el futuro. Quien controla el presente controla el pasado.</p>
 </blockquote>
-<p><a id="un-mundo-feliz-aldous-huxley"></a></p>
-<h1 id="un-mundo-feliz---aldous-huxley-">Un mundo feliz - Aldous Huxley <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="un-mundo-feliz---aldous-huxley">Un mundo feliz - Aldous Huxley</h1>
 <blockquote>
 <p>Un hombre envejece y siente ese sensación radical de debilidad, de fatiga, de malestar, que acompaña a la edad avanzada; e imagina que está enfermo, engaña sus temores con la idea de que su desagradable estado obedece a alguna causa particular, de la que espera recobrarse como si se tratara de una enfermedad. ¡Vaya imaginación! Esta enfermedad es la vejez y es una enfermedad terrible. Dicen que el temor a la muerte y a lo que sigue a la muerte es lo que induce a los hombres a entregarse a la religión cuando envejecen. Pero mi propia experiencia me ha convencido de que, dejando a un lado tales terrores e imaginaciones, el sentimiento religioso tiende a desarrollarse a medida que la imaginación y los sentidos son menos excitables, entonces nuestra razón halla menos obstáculos en su camino, se ve menos ofuscada por las lágrimas, los deseos y las distracciones en que solía entretenerse. Ése es el momento en que Dios emerge como desde detrás de una nube y nuestra alma siente, ve, se vuelve natural...&quot;.</p>
 </blockquote>
@@ -133,8 +137,7 @@
 <blockquote>
 <p>Los dioses son justos, sin duda, pero su código legal es dictado, en última instancia, por las personas que organizan la sociedad. La Providencia recibe órdenes de los hombres.</p>
 </blockquote>
-<p><a id="el-anarquista-que-se-llamaba-como-yo-pablo-martín-sánchez"></a></p>
-<h1 id="el-anarquista-que-se-llamaba-como-yo---pablo-martn-snchez-">El anarquista que se llamaba como yo - Pablo Martín Sánchez <a href="#toc" class="toc-return" title="Tornar a l'índex">↩</a></h1>
+<h1 id="el-anarquista-que-se-llamaba-como-yo---pablo-martn-snchez">El anarquista que se llamaba como yo - Pablo Martín Sánchez</h1>
 <blockquote>
 <p>El país de Don Quijote se ha convertido en el de Sancho Panza: glotón, cobarde, servil, grotesco, incapaz de ninguna idea que exista más allá de los bordes de su pesebre.</p>
 </blockquote>
@@ -154,19 +157,14 @@
 <p>&quot;Anarquistas y burgueses, codo a codo&quot;, donde se afirmaba que los anarquistas no eran sino los burgueses de la clase obrera.</p>
 </blockquote>
 
+</div>
+                </div>
             </div>
         </main>
     </div>
-<footer>
-<nav class="footer-nav">
-    <div class="nav-left">
-        CC BY-SA 4.0 / GPLv3
-    </div>
 
-    <div class="nav-center">
-    </div>
-
-    <div class="nav-right">
+    </main>
+        <footer class="window-footer">
         <input type="checkbox" class="toggle" title="Cambiar tema">
         <a href="https://github.com/alunya-cat/alunya-cat.github.io" aria-label="Github">
             <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -187,10 +185,10 @@
                 tac.aynula@tac
             </span>
         </label>
-    </div>
-</nav>
 </footer>
-</main>
+
+      </div>
+</div>
 <script>
     const themeToggle = document.querySelector('.theme-toggle-btn, .toggle');
     const currentTheme = localStorage.getItem('theme');
@@ -225,12 +223,129 @@
         selection.removeAllRanges();
         selection.addRange(range);
         document.execCommand('copy');
-        button.textContent = 'Copiat!';
+        button.textContent = '¡Copiado!';
         setTimeout(() => { button.textContent = 'Copiar'; }, 2000);
       });
       block.parentNode.insertBefore(button, block);
     });
   });
   </script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const tocLinks = Array.from(document.querySelectorAll('.toc-container a.toc-link'));
+    if (!tocLinks.length) return;
+
+    const scrollContainer = document.querySelector('.window-body');
+
+    const tocEntries = tocLinks.map((link) => {
+      const href = link.getAttribute('href') || '';
+      let id = href.startsWith('#') ? href.slice(1) : '';
+      try { id = decodeURIComponent(id); } catch (error) {}
+      const heading = id ? document.getElementById(id) : null;
+      return heading ? { link, heading } : null;
+    }).filter(Boolean);
+
+    if (!tocEntries.length) return;
+
+    let activeLink = null;
+    const setActive = (entry) => {
+      if (!entry || entry.link === activeLink) return;
+      if (activeLink) {
+        activeLink.classList.remove('is-active');
+        activeLink.removeAttribute('aria-current');
+      }
+      activeLink = entry.link;
+      activeLink.classList.add('is-active');
+      activeLink.setAttribute('aria-current', 'location');
+    };
+
+    const getViewport = () => {
+      if (scrollContainer) {
+        return {
+          top: scrollContainer.getBoundingClientRect().top,
+          height: scrollContainer.clientHeight,
+          scrollTop: scrollContainer.scrollTop,
+          scrollHeight: scrollContainer.scrollHeight
+        };
+      }
+      return {
+        top: 0,
+        height: window.innerHeight,
+        scrollTop: window.scrollY,
+        scrollHeight: document.documentElement.scrollHeight
+      };
+    };
+
+    const updateActiveToc = () => {
+      const view = getViewport();
+      const offset = Math.min(view.height * 0.28, 180);
+      let current = tocEntries[0];
+
+      for (const entry of tocEntries) {
+        const top = entry.heading.getBoundingClientRect().top - view.top;
+        if (top <= offset) {
+          current = entry;
+        } else {
+          break;
+        }
+      }
+
+      if (view.scrollTop + view.height >= view.scrollHeight - 2) {
+        current = tocEntries[tocEntries.length - 1];
+      }
+
+      setActive(current);
+    };
+
+    let ticking = false;
+    const requestUpdate = () => {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(() => {
+        updateActiveToc();
+        ticking = false;
+      });
+    };
+
+    const scrollTarget = scrollContainer || window;
+    scrollTarget.addEventListener('scroll', requestUpdate, { passive: true });
+    window.addEventListener('resize', requestUpdate);
+    updateActiveToc();
+  });
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const titlebar = document.querySelector('.titlebar');
+    const menuToggle = document.querySelector('.titlebar-menu-toggle');
+    const siteNav = document.getElementById('site-nav');
+    if (!titlebar || !menuToggle || !siteNav) return;
+
+    const setMenu = (open) => {
+      titlebar.classList.toggle('menu-open', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    };
+
+    menuToggle.addEventListener('click', () => {
+      setMenu(!titlebar.classList.contains('menu-open'));
+    });
+
+    siteNav.addEventListener('click', (event) => {
+      if (event.target.closest('a')) setMenu(false);
+    });
+
+    document.addEventListener('click', (event) => {
+      if (titlebar.classList.contains('menu-open') && !titlebar.contains(event.target)) {
+        setMenu(false);
+      }
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && titlebar.classList.contains('menu-open')) {
+        setMenu(false);
+      }
+    });
+  });
+</script>
 </body>
 </html>
