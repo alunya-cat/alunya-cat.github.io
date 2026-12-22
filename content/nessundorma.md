@@ -3,47 +3,48 @@ title: Nessun Dorma
 description: 
 date: 2020-09-26
 update: 
-keywords: [reflexió]
+keywords: [reflexión]
+type: article
 ---
 
-Són les 4 de la matinada i el despertador està a punt de sonar.
+Son las 4 de la madrugada y el despertador está a punto de sonar.
 
-Em llevo uns 10 minuts abans de l'alarma perquè el meu cos ja s'ha acostumat a aquest horari. M'han entrenat, com un gos. Durant aquest temps mort, m'agrada reflexionar sobre el meu destí.
+Me levanto unos 10 minutos antes de la alarma porque mi cuerpo ya se ha acostumbrado a este horario. Me han entrenado, como a un perro. Durante ese tiempo muerto, me gusta reflexionar sobre mi destino.
 
-- Hauria d'esforçar-me més?
-- Servirà de res?
+- ¿Debería esforzarme más?
+- ¿Servirá de algo?
 
-L'alarma sona, és hora de llevar-se.
+La alarma suena, es hora de levantarse.
 
-El primer que faig és dutxar-me perquè si no, qualsevol cadira serà la meva tomba. Em dutxo amb aigua freda, no perquè ho digués algun boig d'Internet, sinó perquè surt més barat.
+Lo primero que hago es ducharme porque, si no, cualquier silla será mi tumba. Me ducho con agua fría, no porque lo dijera algún loco de Internet, sino porque sale más barato.
 
-4:20 h. M'agradaria que l'esmorzar fos més sa, però no tinc temps, així que és un cafè amb llet i marxo. És curiós perquè quan era jove, mai m'hauria imaginat que em deixaria anar tant.
+4:20 h. Me gustaría que el desayuno fuera más sano, pero no tengo tiempo, así que es un café con leche y me marcho. Es curioso porque cuando era joven nunca me habría imaginado que me dejaría ir así.
 
-Abans de marxar a la feina, m'agrada respirar l'aire fresc per la finestra per començar el dia amb la millor actitud, però de seguida recordo que visc just al costat d'una de les principals artèries de la ciutat.
+Antes de marcharme al trabajo, me gusta respirar el aire fresco por la ventana para empezar el día con la mejor actitud, pero enseguida recuerdo que vivo justo al lado de una de las principales arterias de la ciudad.
 
-Recordo un dissabte que uns borratxos em van preguntar si anava a saltar. Vaig pensar que era una mala broma, però ara que hi penso, crec que estaven realment preocupats per mi.
+Recuerdo un sábado en que unos borrachos me preguntaron si iba a saltar. Pensé que era una mala broma, pero ahora que lo pienso, creo que estaban realmente preocupados por mí.
 
-És hora d'anar a treballar.
+Es hora de ir a trabajar.
 
-Tanco la porta i surto del pis que oficialment serà meu d'aquí a 30 anys. Prego a Déu que tots els veïns tinguin les instal·lacions de gas i electricitat en bon estat, perquè quan torni encara tingui un lloc on morir-me.
+Cierro la puerta y salgo del piso que oficialmente será mío dentro de 30 años. Rezo a Dios para que todos los vecinos tengan las instalaciones de gas y electricidad en buen estado, para que cuando vuelva todavía tenga un lugar donde morirme.
 
-Abans anava en transport públic a la feina, però de vegades em trobava amb antics companys. Em molestava quan un d'ells feia veure que no em coneixia o senzillament no em veia, però ara em resulta molt més fàcil que continuï així.
+Antes iba en transporte público al trabajo, pero a veces me encontraba con antiguos compañeros. Me molestaba cuando uno de ellos hacía como que no me conocía o simplemente no me veía, pero ahora me resulta mucho más fácil que siga siendo así.
 
-Treballo amb el públic, i a aquella hora del dia veus gent esgotada, cansada de la vida. Han estat arrencats dels seus somnis, dels quals preferirien no haver-se despertat. Van a llocs on no volen ser. Si ara passés alguna cosa, estic segur que ningú no aixecaria un dit per ajudar.
+Trabajo con el público, y a esa hora del día ves gente agotada, cansada de la vida. Han sido arrancados de sus sueños, de los cuales preferirían no haberse despertado. Van a lugares donde no quieren estar. Si ahora pasara algo, estoy seguro de que nadie levantaría un dedo para ayudar.
 
-La meva jornada laboral s'acaba i vaig a casa, la mateixa rutina de sempre. Una rutina sense propòsit destrueix la salut mental, t'mata a poc a poc ─*També em matarà a mi?*─.
+Mi jornada laboral se acaba y voy a casa, la misma rutina de siempre. Una rutina sin propósito destruye la salud mental, te mata poco a poco ─*¿También me matará a mí?*─.
 
-Són les nou del vespre i em fico al llit amb la mateixa esperança de sempre, desitjant no despertar-me demà. És impossible dormir perquè els meus estimats veïns tornen a discutir, com cada nit. Abans ho feien amb una mica més de discreció, però ara que tot el veïnat ho sap, ja els és igual. No sé si una vida plena de drama seria més interessant. No ho sé, crec que prefereixo tenir els meus drames interns, en la meva ment.
+Son las nueve de la noche y me meto en la cama con la misma esperanza de siempre, deseando no despertarme mañana. Es imposible dormir porque mis queridos vecinos vuelven a discutir, como cada noche. Antes lo hacían con un poco más de discreción, pero ahora que todo el vecindario lo sabe, ya les da igual. No sé si una vida llena de drama sería más interesante. No lo sé, creo que prefiero tener mis dramas internos, en mi mente.
 
-Continuen discutint, així que em refugio en els meus pensaments fins que l'esgotament mental em vènc i m'adormo. Sempre són els mateixos records, els mateixos escenaris, en el meu cas sempre és el mateix enigma:
+Siguen discutiendo, así que me refugio en mis pensamientos hasta que el agotamiento mental me vence y me quedo dormido. Siempre son los mismos recuerdos, los mismos escenarios, en mi caso siempre es el mismo enigma:
 
-## Què neix cada nit i mor a cada albada?
+## ¿Qué nace cada noche y muere en cada amanecer?
 
-La resposta és **esperança**. La primera vegada que vaig llegir aquest enigma, no el vaig entendre, però amb el temps, normalment quan has tocat fons a la teva vida, acabes entenent-lo. 
+La respuesta es **esperanza**. La primera vez que leí este enigma no lo entendí, pero con el tiempo, normalmente cuando has tocado fondo en tu vida, acabas entendiéndolo. 
 
-Vas al llit cada nit amb un objectiu, una intenció. Saps quins passos has de fer per sortir del forat de merda on ets. Conscient de la teva misèria, saps que vas dir el mateix ahir a la nit, i la nit anterior, però aquesta vegada és diferent.
-Ets prou madur per saber que els teus fracassos del passat no poden carregar el teu futur, amb la humilitat de qui sap que l'orgull et pot encegar ─*aquesta vegada ho aconseguiràs, demà ho aconseguiràs tot*─.
+Te vas a la cama cada noche con un objetivo, una intención. Sabes qué pasos tienes que dar para salir del agujero de mierda en el que estás. Consciente de tu miseria, sabes que dijiste lo mismo anoche, y la noche anterior, pero esta vez es diferente.
+Eres lo bastante maduro para saber que tus fracasos del pasado no pueden cargar tu futuro, con la humildad de quien sabe que el orgullo te puede cegar ─*esta vez lo conseguirás, mañana lo conseguirás todo*─.
 
-Sort un nou dia (i això no és poca cosa) i t'adones que aquest és el matí en què les coses haurien de millorar, que aquest és el matí en què hauries de fer totes les coses que vas dir ahir ─*en realitat no tenies intenció de fer-les, només vas delegar aquestes accions al teu jo futur* ─, però avui és el demà d'ahir i no hi ha cap *jo del demà* present, i ets tu amb la mateixa depressió i amargor de sempre.
+Sale un nuevo día (y eso no es poca cosa) y te das cuenta de que esta es la mañana en la que las cosas deberían mejorar, que esta es la mañana en la que deberías hacer todas las cosas que dijiste ayer ─*en realidad no tenías intención de hacerlas, solo delegaste esas acciones en tu yo futuro* ─, pero hoy es el mañana de ayer y no hay ningún *yo del mañana* presente, y eres tú con la misma depresión y amargura de siempre.
 
-La teva **esperança**, la teva determinació (que feia només 6 hores que estava en el seu punt àlgid) s'esvaeix com el cafè torrat que acabes de vessar a la teva tassa d'aigua bullent.
+Tu **esperanza**, tu determinación (que hacía solo 6 horas que estaba en su punto álgido) se desvanece como el café tostado que acabas de verter en tu taza de agua hirviendo.

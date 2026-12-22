@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8" />
+<title>Colofón · Alunya</title>
+<meta name="description" content="" />
+<meta name="keywords" content="blog" />
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<link rel="stylesheet" href="style.css" />
+<!-- Favicon vacío intencionadamente para evitar una petición externa. -->
+<link rel="icon" href="data:," />
+<!-- El feed sólo se enlaza desde el índice principal (path == "index.html"). -->
+
+</head>
+<body>
+<div class="app-frame">
+  <div class="window">
+    <a href="#content" class="skip-link">Saltar al contenido</a>
+    <header class="titlebar">
+      <div class="titlebar-lights">
+        <span class="traffic traffic-red" aria-hidden="true"></span>
+        <span class="traffic traffic-yellow" aria-hidden="true"></span>
+        <span class="traffic traffic-green" aria-hidden="true"></span>
+        <a class="back sketch-trigger" href="index.html">
+          <svg viewBox="0 0 88 44" width="88" height="44" class="sketch back-thread" style="--stroke:1.5;--n:2" aria-hidden="true" focusable="false">
+            <path d="M86 22 L79 22 C72.5 22 71 33.5 62 33.5 C53 33.5 51 10.5 42 10.5 C33 10.5 31 33.5 22 33.5 C15 33.5 14 22 10 22 L4.8 22" pathLength="100" class="mark mark-path" style="--i:0"></path>
+            <path d="M8.4 18.4 L4.8 22 L8.4 25.6" pathLength="100" class="mark mark-path" style="--i:1"></path>
+          </svg>
+          <span class="back-label">Inicio</span>
+        </a>
+      </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Mostrar u ocultar menú">
+      <nav id="site-nav" class="nav-links" aria-label="Navegación principal">
+                <a href="usos.html">Usos</a>
+                <a href="colofon.html">Colofón</a>
+              </nav>
+      <label for="menu-toggle" class="titlebar-menu-toggle" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+            <a class="titlebar-logo" href="https://alunya.cat/" aria-label="Alunya">
+        <img src="https://alunya.cat/logo.png" alt="Alunya">
+      </a>
+    </header>
+    <main id="content" tabindex="-1" class="window-body">
+      <div class="wrapper post-wrapper">
+    <div>
+        <div class="block post-block">
+            <header class="post-header">
+                <h1 class="post-title">Colofón</h1>
+                
+                <div class="post-meta">
+                    <time datetime="2026-01-18">18 de enero de 2026</time>
+                    · 4 min
+                    
+                    · <a href="topics/blog.html">#blog</a>
+
+                </div>
+            </header>
+            <hr>
+            <div class="post-body">
+                <div class="post-content">
+<p>Cuando oí hablar por primera vez de este tipo de páginas, no entendí realmente a qué se referían. Para mí, «el colofón» es un texto al final de un documento que proporciona información sobre su autoría e impresión.</p>
+<p>Tuve que investigar un poco y entender que este colofón se encuentra en una página separada para describir las herramientas, los sistemas y las fuentes utilizados para crear el sitio web y para reconocer los recursos empleados para producirlo.</p>
+<p>Por tanto, incluye el software, el hardware y los lenguajes de programación utilizados en la preparación de los textos y en la creación del sitio, así como el tipo de servidor en el que se ejecuta.</p>
+<p>Todo su contenido está escrito en archivos Markdown mediante cualquier editor de texto; actualmente utilizo <em>VSCodium</em>.</p>
+<p>Posteriormente ejecuto el archivo <em>luasmith</em> para generar los archivos de la carpeta <em>out</em> que serán subidos a Github mediante <strong>git</strong>.</p>
+<h2 id="infraestructura">Infraestructura</h2>
+<ul>
+<li><strong>Registrador del dominio</strong>: Github Pages.</li>
+<li><strong>Alojamiento</strong>: Github Pages.</li>
+<li><strong>Repositori</strong>: <a href="https://github.com/alunya-cat">https://github.com/alunya-cat</a></li>
+<li><strong>Despliegue</strong>: <a href="https://github.com/alunya-cat/alunya-cat.github.io/blob/main/.github/workflows/static.yml">Github Actions</a>.</li>
+</ul>
+<h2 id="stack-tecnolgico">Stack tecnológico</h2>
+<ul>
+<li><strong>Generador del sitio</strong>: <a href="https://github.com/jaredkrinke/luasmith/">Luasmith</a></li>
+<li><strong>Tema</strong>: Tema original de <a href="https://github.com/jaredkrinke/luasmith/tree/main/themes/blog">blog</a>, el que viene por defecto con <em>Luasmith</em>, pero ahora muy modificado que yo llamo <em>catalán</em>.</li>
+</ul>
+<h2 id="diseo-y-caractersticas">Diseño y características</h2>
+<ul>
+<li>Un pie de página con enlaces útiles.</li>
+<li>Un botón para cambiar entre el modo claro y oscuro.</li>
+<li><code>site.description</code> en <em>theme.lua</em> para una breve descripción del blog.</li>
+<li><code>site.email</code> en <em>theme.lua</em> para añadir tu email. Este debe estar al revés para ofuscarlo.</li>
+<li>Una página de error 404 (<a href="https://alunya-cat.github.io/404.html">https://alunya-cat.github.io/404.html</a>)</li>
+<li>Borradores o archivos Markdown que no quiero que aparezcan en la lista de índice, pero que quiero que se generen igualmente para poder acceder a ellos mediante un enlace directo. Esto se consigue con <code>^[^_].*%.html$</code>, lo que significa que todos los archivos Markdown que empiecen con un guion bajo se tratarán de esta manera.</li>
+<li>Ofuscación del correo electrónico mediante CSS <code>unicode-bidi: bidi-override; direction: rtl</code>.</li>
+<li>Seguimiento RSS localizado en <a href="https://alunya-cat.github.io/feed.xml">https://alunya-cat.github.io/feed.xml</a>.</li>
+<li>Se le ha añadido la etiqueta <strong>update</strong> al Markdown que se ve reflejado en:<ul>
+<li><em>theme.lua</em> con <code>&lt;div class=&quot;date-update&quot;&gt;&lt;%= item.update %&gt;&lt;/div&gt;</code>.</li>
+<li><em>post.lua</em> con <code>&lt;div class=&quot;date-update&quot;&gt;&lt;%= update %&gt;&lt;/div&gt;</code>.</li>
+</ul>
+</li>
+<li>Se le ha añadido la etiqueta <strong>keyword</strong> a <em>theme.lua</em> con <code>&lt;div class=&quot;keyword&quot;&gt; &lt;% if item.keywords then -%&gt; &lt;%- keywordList(pathToRoot, item.keywords) %&gt; &lt;% end -%&gt;&lt;/div&gt;&lt;% end -%&gt; </code></li>
+<li>Se le ha añadido la etiqueta <strong>description</strong> a <em>theme.lua</em> con <code>&lt;div class=&quot;description&quot;&gt;&lt;%= item.description %&gt;&lt;/div&gt;</code>.</li>
+<li>Se le ha añadido la etiqueta <strong>readingTime</strong> a <em>theme.lua</em> con <code>&lt;%= item.readingTime %&gt;</code>.</li>
+</ul>
+<h2 id="contenido-y-licencias">Contenido y licencias</h2>
+<p>Este proyecto opera bajo una <strong>doble licencia</strong> para separar el código del contenido editorial:</p>
+<ol>
+<li><strong>Código del Tema</strong></li>
+</ol>
+<p>Todo el código fuente desarrollado para este tema está licenciado bajo la <strong>GNU General Public License v3.0 (GPLv3)</strong>.
+Esto garantiza que el software permanezca libre y abierto para todo el mundo.
+Puedes consultar el texto completo en el archivo <a href="https://github.com/alunya-cat/alunya-cat.github.io/blob/main/LICENSE">LICENSE</a>.</p>
+<ol start="2">
+<li><strong>Contenido (Artículos y Textos)</strong></li>
+</ol>
+<p>Salvo que se indique lo contrario, el contenido de los artículos, las entradas del blog y la documentación está sujeto a la licencia <strong>Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)</strong>.
+Esto significa que eres libre de compartir y adaptar el contenido, siempre que des el crédito adecuado y distribuyas tus contribuciones bajo la misma licencia.</p>
+<h2 id="analticas-y-privacidad">Analíticas y privacidad</h2>
+<ul>
+<li><strong>Analíticas</strong>: Este sitio no posee ni utiliza servicios de analítica.</li>
+<li><strong>Cookies</strong>: Este sitio no utiliza cookies.</li>
+<li><strong>Anuncios</strong>: Este sitio está completamente libre de anuncios.</li>
+<li><strong>Conservación de datos</strong>: Nosotros no guardamos ningún dato de tu visita.</li>
+</ul>
+<p>Los artículos de este sitio pueden incluir contenido incrustado (por ejemplo, vídeos, imágenes, artículos, etc.). El contenido incrustado de otras webs se comporta exactamente igual que si el visitante hubiera visitado la otra web.</p>
+<p>Estas webs pueden recopilar datos sobre ti, utilizar cookies, incrustar un seguimiento adicional de terceros y supervisar tu interacción con este contenido incrustado, incluido el seguimiento de tu interacción con el contenido incrustado si tienes una cuenta y has iniciado sesión en esa web.</p>
+
+</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </main>
+        <footer class="window-footer">
+        <input type="checkbox" class="toggle" title="Cambiar tema">
+        <a href="https://github.com/alunya-cat/alunya-cat.github.io" aria-label="Github">
+            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+        </a>
+        <a href="feed.xml"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11a9 9 0 0 1 9 9"></path>
+                <path d="M4 4a16 16 0 0 1 16 16"></path>
+                <circle cx="5" cy="19" r="1"></circle>
+            </svg></a>
+        <label class="contact-toggle">
+            <input type="checkbox"> <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span class="email-reveal">
+                tac.aynula@tac
+            </span>
+        </label>
+</footer>
+
+      </div>
+</div>
+</body>
+</html>
